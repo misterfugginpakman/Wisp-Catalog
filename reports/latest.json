@@ -1,0 +1,734 @@
+{
+  "checkedAt": "2026-12-04T21:54:49.769780+00:00",
+  "projects": [
+    {
+      "id": "zelda64-recomp",
+      "source": "GitHub",
+      "tag": "v1.2.2",
+      "assets": [
+        "Zelda64Recompiled-v1.2.2-Linux-ARM64.zip",
+        "Zelda64Recompiled-v1.2.2-Linux-Flatpak-X64.zip",
+        "Zelda64Recompiled-v1.2.2-Linux-X64.zip",
+        "Zelda64Recompiled-v1.2.2-macOS.zip",
+        "Zelda64Recompiled-v1.2.2-Windows.zip"
+      ],
+      "error": null
+    },
+    {
+      "id": "openrct2",
+      "source": "GitHub",
+      "tag": "v0.5.7",
+      "assets": [
+        "OpenRCT2-v0.5.7-android.apk",
+        "OpenRCT2-v0.5.7-Linux-bookworm-x86_64.tar.gz",
+        "OpenRCT2-v0.5.7-Linux-noble-x86_64.tar.gz",
+        "OpenRCT2-v0.5.7-Linux-resolute-x86_64.tar.gz",
+        "OpenRCT2-v0.5.7-Linux-trixie-x86_64.tar.gz",
+        "OpenRCT2-v0.5.7-linux-x86_64.AppImage",
+        "OpenRCT2-v0.5.7-macos-universal.zip",
+        "OpenRCT2-v0.5.7-sha256sums.txt",
+        "OpenRCT2-v0.5.7-windows-installer-arm64.exe",
+        "OpenRCT2-v0.5.7-windows-installer-win32.exe",
+        "OpenRCT2-v0.5.7-windows-installer-x64.exe",
+        "OpenRCT2-v0.5.7-windows-portable-arm64.zip",
+        "OpenRCT2-v0.5.7-windows-portable-win32.zip",
+        "OpenRCT2-v0.5.7-windows-portable-x64.zip",
+        "OpenRCT2-v0.5.7-windows-symbols-arm64.zip",
+        "OpenRCT2-v0.5.7-windows-symbols-win32.zip",
+        "OpenRCT2-v0.5.7-windows-symbols-x64.zip"
+      ],
+      "error": null
+    },
+    {
+      "id": "openra",
+      "source": "GitHub",
+      "tag": "release-20250330",
+      "assets": [
+        "OpenRA-Dune-2000-x86_64.AppImage",
+        "OpenRA-Dune-2000-x86_64.AppImage.zsync",
+        "OpenRA-Red-Alert-x86_64.AppImage",
+        "OpenRA-Red-Alert-x86_64.AppImage.zsync",
+        "OpenRA-release-20250330-source.tar.bz2",
+        "OpenRA-release-20250330-x64-winportable.zip",
+        "OpenRA-release-20250330-x64.exe",
+        "OpenRA-release-20250330-x86-winportable.zip",
+        "OpenRA-release-20250330-x86.exe",
+        "OpenRA-release-20250330.dmg",
+        "OpenRA-Tiberian-Dawn-x86_64.AppImage",
+        "OpenRA-Tiberian-Dawn-x86_64.AppImage.zsync"
+      ],
+      "error": null
+    },
+    {
+      "id": "supertux",
+      "source": "GitHub",
+      "tag": "v0.7.0.1",
+      "assets": [
+        "SuperTux-0.7.0.1-arm64-v8a.apk",
+        "SuperTux-0.7.0.1-armeabi-v7a.apk",
+        "SuperTux-0.7.0.1-x86.apk",
+        "SuperTux-0.7.0.1-x86_64.apk",
+        "SuperTux-v0.7.0.1-Darwin-arm64.dmg",
+        "SuperTux-v0.7.0.1-Darwin-x86_64.dmg",
+        "SuperTux-v0.7.0.1-FreeBSD-14.3-Release.tar.gz",
+        "SuperTux-v0.7.0.1-FreeBSD-15.0-Release.tar.gz",
+        "SuperTux-v0.7.0.1-Source.tar.gz",
+        "SuperTux-v0.7.0.1-win32-portable.zip",
+        "SuperTux-v0.7.0.1-win32.msi",
+        "SuperTux-v0.7.0.1-win64-portable.zip",
+        "SuperTux-v0.7.0.1-win64.msi",
+        "SuperTux-v0.7.0.1-x86_64.flatpak",
+        "SuperTux-v0.7.0.1.glibc2.43-x86_64.AppImage"
+      ],
+      "error": null
+    },
+    {
+      "id": "audacity",
+      "source": "GitHub",
+      "tag": "Audacity-4.0.2",
+      "assets": [
+        "audacity-linux-4.0.2-aarch64.AppImage",
+        "audacity-linux-4.0.2-x86_64.AppImage",
+        "audacity-macOS-4.0.2-arm64.dmg",
+        "audacity-macOS-4.0.2-universal.dmg",
+        "audacity-macOS-4.0.2-x86_64.dmg",
+        "audacity-sources-4.0.2.tar.xz",
+        "audacity-win-4.0.2-arm64.7z",
+        "audacity-win-4.0.2-arm64.msi",
+        "audacity-win-4.0.2-x86_64.7z",
+        "audacity-win-4.0.2-x86_64.msi",
+        "CHECKSUMS.txt"
+      ],
+      "error": null
+    },
+    {
+      "id": "ship-harkinian",
+      "source": "GitHub",
+      "tag": "9.3.1",
+      "assets": [
+        "SoH-Dewey-Bravo-Mac.zip",
+        "SoH-Dewey-Bravo-Win64.zip",
+        "SoH-Dewey-Bravo.appimage"
+      ],
+      "error": null
+    },
+    {
+      "id": "2ship",
+      "source": "GitHub",
+      "tag": "5.0.1",
+      "assets": [
+        "2Ship-Battler-Bravo-Linux.zip",
+        "2Ship-Battler-Bravo-Mac.zip",
+        "2Ship-Battler-Bravo-Win64.zip"
+      ],
+      "error": null
+    },
+    {
+      "id": "starship",
+      "source": "GitHub",
+      "tag": "v2.0.0",
+      "assets": [
+        "Starship-Barnard-Alfa-Linux.zip",
+        "Starship-Barnard-Alfa-Switch.zip",
+        "Starship-Barnard-Alfa-Windows.zip"
+      ],
+      "error": null
+    },
+    {
+      "id": "spaghetti-kart",
+      "source": "GitHub",
+      "tag": "1.0.0",
+      "assets": [
+        "spaghetti-linux.zip",
+        "spaghetti-mac-arm64.zip",
+        "spaghetti-mac-intel-x64.zip",
+        "spaghetti-windows.zip"
+      ],
+      "error": null
+    },
+    {
+      "id": "banjo-recomp",
+      "source": "GitHub",
+      "tag": "v1.0.2",
+      "assets": [
+        "BanjoRecompiled-v1.0.2-Linux-ARM64.tar.gz",
+        "BanjoRecompiled-v1.0.2-Linux-Flatpak-X64.zip",
+        "BanjoRecompiled-v1.0.2-Linux-X64.tar.gz",
+        "BanjoRecompiled-v1.0.2-macOS.zip",
+        "BanjoRecompiled-v1.0.2-Windows.zip"
+      ],
+      "error": null
+    },
+    {
+      "id": "unleashed-recomp",
+      "source": "GitHub",
+      "tag": "v1.0.3",
+      "assets": [
+        "UnleashedRecomp-Flatpak.zip",
+        "UnleashedRecomp-Windows.zip"
+      ],
+      "error": null
+    },
+    {
+      "id": "devilutionx",
+      "source": "GitHub",
+      "tag": "1.5.5",
+      "assets": [
+        "devilutionx-3ds.3dsx",
+        "devilutionx-3ds.cia",
+        "devilutionx-amiga-m68k",
+        "devilutionx-android.apk",
+        "devilutionx-iOS.ipa",
+        "devilutionx-lepus.opk",
+        "devilutionx-linux-aarch64.tar.xz",
+        "devilutionx-linux-i386.tar.xz",
+        "devilutionx-linux-x86_64.appimage",
+        "devilutionx-linux-x86_64.tar.xz",
+        "devilutionx-macOS-10.4-tiger-ppc.dmg",
+        "devilutionx-macOS-intel-x86.dmg",
+        "devilutionx-macOS-universal.dmg",
+        "devilutionx-miyoo-mini-miniui.zip",
+        "devilutionx-miyoo-mini-onion-os.zip",
+        "devilutionx-ps4.pkg",
+        "devilutionx-retrofw.opk",
+        "devilutionx-rg350.opk",
+        "devilutionx-src-fully-vendored.tar.xz",
+        "devilutionx-src.tar.xz",
+        "devilutionx-switch.nro",
+        "devilutionx-vita.vpk",
+        "devilutionx-windows-i386.zip",
+        "devilutionx-windows-x86_64.zip",
+        "devilutionx-windows-xp-32bit.zip",
+        "devilutionx-xbox-one-series.zip",
+        "devilutionx-xbox.zip"
+      ],
+      "error": null
+    },
+    {
+      "id": "openmw",
+      "source": "Flathub",
+      "available": true,
+      "error": null
+    },
+    {
+      "id": "dxx-rebirth",
+      "source": "GitHub",
+      "tag": null,
+      "assets": [],
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "supertuxkart",
+      "source": "GitHub",
+      "tag": "1.5",
+      "assets": [
+        "SuperTuxKart-1.5-installer-aarch64.exe",
+        "SuperTuxKart-1.5-installer-i686.exe",
+        "SuperTuxKart-1.5-installer-x86_64.exe",
+        "SuperTuxKart-1.5-linux-arm64.tar.gz",
+        "SuperTuxKart-1.5-linux-armv7.tar.gz",
+        "SuperTuxKart-1.5-linux-riscv64.tar.gz",
+        "SuperTuxKart-1.5-linux-x86.tar.gz",
+        "SuperTuxKart-1.5-linux-x86_64.tar.gz",
+        "SuperTuxKart-1.5-mac-signed.zip",
+        "SuperTuxKart-1.5-src.tar.gz",
+        "SuperTuxKart-1.5-switch.zip",
+        "SuperTuxKart-1.5-win.zip",
+        "SuperTuxKart-1.5.apk"
+      ],
+      "error": null
+    },
+    {
+      "id": "xonotic",
+      "source": "Flathub",
+      "available": true,
+      "error": null
+    },
+    {
+      "id": "wesnoth",
+      "source": "GitHub",
+      "tag": null,
+      "assets": [],
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "id": "openttd",
+      "source": "GitHub",
+      "tag": "15.3",
+      "assets": [],
+      "error": null
+    },
+    {
+      "id": "endless-sky",
+      "source": "GitHub",
+      "tag": "v0.11.4",
+      "assets": [
+        "Endless-Sky-v0.11.4.dmg",
+        "EndlessSky-v0.11.4-win32-setup.exe",
+        "EndlessSky-v0.11.4-win64-setup.exe",
+        "EndlessSky-win32-v0.11.4.zip",
+        "EndlessSky-win64-v0.11.4.zip",
+        "Endless_Sky-v0.11.4-x86_64.AppImage"
+      ],
+      "error": null
+    },
+    {
+      "id": "luanti",
+      "source": "GitHub",
+      "tag": "5.18.1",
+      "assets": [
+        "luanti-5.18.1-arm64-v8a.apk",
+        "luanti-5.18.1-armeabi-v7a.apk",
+        "luanti-5.18.1-win32.zip",
+        "luanti-5.18.1-win64.zip",
+        "luanti-5.18.1-x86.apk",
+        "luanti-5.18.1-x86_64.apk",
+        "luanti-5.18.1.aab",
+        "luanti-5.18.1.exe",
+        "luanti_5.18.1_macos12.3_arm64.zip",
+        "luanti_5.18.1_macos12.3_x86_64.zip"
+      ],
+      "error": null
+    },
+    {
+      "id": "veloren",
+      "source": "Flathub",
+      "available": true,
+      "error": null
+    },
+    {
+      "id": "warzone2100",
+      "source": "Flathub",
+      "available": true,
+      "error": null
+    },
+    {
+      "id": "zeroad",
+      "source": "Flathub",
+      "available": true,
+      "error": null
+    },
+    {
+      "id": "krita",
+      "source": "Flathub",
+      "available": true,
+      "error": null
+    },
+    {
+      "id": "blender",
+      "source": "Flathub",
+      "available": true,
+      "error": null
+    },
+    {
+      "id": "gimp",
+      "source": "Flathub",
+      "available": true,
+      "error": null
+    },
+    {
+      "id": "obs",
+      "source": "Flathub",
+      "available": true,
+      "error": null
+    },
+    {
+      "id": "kdenlive",
+      "source": "Flathub",
+      "available": true,
+      "error": null
+    },
+    {
+      "id": "vlc",
+      "source": "Flathub",
+      "available": true,
+      "error": null
+    }
+  ],
+  "candidates": [
+    {
+      "repository": "elipp/ctr-rs",
+      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
+      "url": "https://github.com/elipp/ctr-rs",
+      "review": "Required"
+    },
+    {
+      "repository": "PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "url": "https://github.com/PaulCombal/mw2-recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "Shagg88/Athelas",
+      "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
+      "url": "https://github.com/Shagg88/Athelas",
+      "review": "Required"
+    },
+    {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "undecuple/project-pyrrhus",
+      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+      "url": "https://github.com/undecuple/project-pyrrhus",
+      "review": "Required"
+    },
+    {
+      "repository": "nekomancer01/DarkSoulsPS2",
+      "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
+      "url": "https://github.com/nekomancer01/DarkSoulsPS2",
+      "review": "Required"
+    },
+    {
+      "repository": "Wndwsqrrl/MLBBobble-recomp",
+      "description": "Native Windows PC ports of the Xbox 360 games MLB Bobblehead Pros and MLB Bobblehead Battle, made with ReXGlue and static recompilation.",
+      "url": "https://github.com/Wndwsqrrl/MLBBobble-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "catsandsoup/eod-recomp",
+      "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
+      "url": "https://github.com/catsandsoup/eod-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "Berny23/slingshot-animals-recomp",
+      "description": "Unofficial static recompilation of Rovio's old Android Angry Birds games (+ mods) for Linux, Windows, macOS, 64-bit Android and Nintendo Switch (homebrew). Games: Classic, Seasons, Rio, Space, Star Wars, Star Wars 2, Stella.",
+      "url": "https://github.com/Berny23/slingshot-animals-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "PBera18/B2recomp",
+      "description": "Recompile Bayonetta 2 statically for native Windows play from your own Switch dump, with reimplemented input, audio, and NVN-on-Vulkan graphics.",
+      "url": "https://github.com/PBera18/B2recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "47PADO47/nfs-mw",
+      "description": "🦀 Rust rewrite of Need for Speed: Most Wanted (2005) PC v1.3 / Black Edition with bevy engine",
+      "url": "https://github.com/47PADO47/nfs-mw",
+      "review": "Required"
+    },
+    {
+      "repository": "dorPXP/driftdroid",
+      "description": "A feature rich Android Port of Mario Kart Wii and Retro Rewind, fast and cool.",
+      "url": "https://github.com/dorPXP/driftdroid",
+      "review": "Required"
+    },
+    {
+      "repository": "spacefarergames/AloneInTheDarkReHaunted",
+      "description": "A heavily enhanced port and dynamic recomp of Alone In The Dark 1, with Textured Models, HD-4K background replacements, QOL improvements, controller support and so much more.",
+      "url": "https://github.com/spacefarergames/AloneInTheDarkReHaunted",
+      "review": "Required"
+    },
+    {
+      "repository": "Broly1/freekstyle-native-port",
+      "description": "Unofficial native Linux port of Freekstyle (PS2) in Rust + Vulkan. No game data included; bring your own disc.",
+      "url": "https://github.com/Broly1/freekstyle-native-port",
+      "review": "Required"
+    },
+    {
+      "repository": "FastestMolasses/extermination-recomp",
+      "description": "Recompilation of the 2001 PS2 game",
+      "url": "https://github.com/FastestMolasses/extermination-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
+      "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
+      "url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "CharlotteCross1998/awesome-game-decompilations",
+      "description": "A curated list of awesome game decompilations, recompilations and disassemblies.",
+      "url": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
+      "review": "Required"
+    },
+    {
+      "repository": "BlackLineInteractive/FerrariVirtualRace-MacOS-Port",
+      "description": "Native macOS port of Ferrari Virtual Race (2009) & Ray Tracing mod",
+      "url": "https://github.com/BlackLineInteractive/FerrariVirtualRace-MacOS-Port",
+      "review": "Required"
+    },
+    {
+      "repository": "1vs100/1vs100-reborn-pc",
+      "description": "1 vs 100 Xbox 360 game, ported to PC (windows, linux, mac) and xbox one/series in dev mode",
+      "url": "https://github.com/1vs100/1vs100-reborn-pc",
+      "review": "Required"
+    },
+    {
+      "repository": "saulob/tmnt-turtles-in-time-reshelled-recompiled",
+      "description": "TMNT: Turtles in Time Re-Shelled native PC port via static recompilation, with 4K rendering, 4-player online co-op, Português Brasil, TRG launcher, and experimental Linux/Steam Deck support",
+      "url": "https://github.com/saulob/tmnt-turtles-in-time-reshelled-recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "rzrbld/TheFamilia",
+      "description": "The Familia — ARM64 Linux port of Mafia: The City of Lost Heaven (2002), using static recompilation, SDL2 and OpenGL ES. Players supply their own game files.",
+      "url": "https://github.com/rzrbld/TheFamilia",
+      "review": "Required"
+    },
+    {
+      "repository": "rzrbld/ReRED_Faction_Duo",
+      "description": "ReRed Faction II — ARM64 Linux port of Red Faction II (2003), using static recompilation, SDL2 and OpenGL ES. Players supply their own game (GOG.com).",
+      "url": "https://github.com/rzrbld/ReRED_Faction_Duo",
+      "review": "Required"
+    },
+    {
+      "repository": "saulob/el-chavo-kart-recompiled",
+      "description": "Chaves Kart (El Chavo Kart) for Xbox 360, statically recompiled as a native PC port for Windows and Linux, with online multiplayer, modern graphics options and Steam Deck support",
+      "url": "https://github.com/saulob/el-chavo-kart-recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "rzrbld/ReConflict",
+      "description": "Community ARM64 port for Conflict: Desert Storm using static recompilation, SDL2 and OpenGL ES. Players supply their own game.",
+      "url": "https://github.com/rzrbld/ReConflict",
+      "review": "Required"
+    },
+    {
+      "repository": "rzrbld/The-ReThing",
+      "description": "The ReThing — ARM64 Linux port of The Thing (2002), using static recompilation, SDL2 and OpenGL ES. Users supply their own game files.",
+      "url": "https://github.com/rzrbld/The-ReThing",
+      "review": "Required"
+    },
+    {
+      "repository": "rzrbld/vurus",
+      "description": "unofficial port of Vyruz: Destruction of the Untel Empire",
+      "url": "https://github.com/rzrbld/vurus",
+      "review": "Required"
+    },
+    {
+      "repository": "GABRIELNNK/Bigodao",
+      "description": "A static recompilation study and native port of Wario Land: Super Mario Land 3 with native widescreen support, 3D gameplay (experimental), mods support for HD tile and remastered music.",
+      "url": "https://github.com/GABRIELNNK/Bigodao",
+      "review": "Required"
+    },
+    {
+      "repository": "Jorge262007/FFTARecomp",
+      "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a one-click installer.",
+      "url": "https://github.com/Jorge262007/FFTARecomp",
+      "review": "Required"
+    },
+    {
+      "repository": "saulob/geometry-wars-retro-evolved-2-recompiled",
+      "description": "Geometry Wars: Retro Evolved 2 native PC port via static recompilation, with TRG launcher, high frame rates, local achievements and offline leaderboards",
+      "url": "https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
+      "repository": "PipeKnight/drig-race-driver",
+      "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
+      "url": "https://github.com/PipeKnight/drig-race-driver",
+      "review": "Required"
+    },
+    {
+      "repository": "XSauroxPlayer/CrazyDrake-Revived",
+      "description": "Native C + SDL3 port of Crazy Drake for modern Windows, rebuilt from the retail executable with Ghidra",
+      "url": "https://github.com/XSauroxPlayer/CrazyDrake-Revived",
+      "review": "Required"
+    },
+    {
+      "repository": "Subarasheese/pes6decomp",
+      "description": "A decompilation of Pro Evolution Soccer 6 PS2 PAL (SLES-542.03)",
+      "url": "https://github.com/Subarasheese/pes6decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/expert-xylophone",
+      "description": "Expert xylophone.",
+      "url": "https://github.com/Tatsh/expert-xylophone",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/expert-satphone",
+      "description": "Expert satellite phone.",
+      "url": "https://github.com/Tatsh/expert-satphone",
+      "review": "Required"
+    },
+    {
+      "repository": "Xeeynamo/sotn-decomp",
+      "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
+      "url": "https://github.com/Xeeynamo/sotn-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/coastline",
+      "description": "Reconstructed source of the Nintendo 64 game Top Gear Rally.",
+      "url": "https://github.com/Tatsh/coastline",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/wavelength",
+      "description": "Reconstructed source of the PlayStation 2 game Amplitude.",
+      "url": "https://github.com/Tatsh/wavelength",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/resonance",
+      "description": "Reconstructed source of the PlayStation 2 game FreQuency.",
+      "url": "https://github.com/Tatsh/resonance",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/expert-rotary-phone",
+      "description": "Expert Rotary Phone.",
+      "url": "https://github.com/Tatsh/expert-rotary-phone",
+      "review": "Required"
+    },
+    {
+      "repository": "OpenGangstar/gangstar-wch-decomp",
+      "description": "Decompilation of Gangstar: West Coast Hustle (Gameloft, 2009, Android) — native ARM library, 4,661 game functions",
+      "url": "https://github.com/OpenGangstar/gangstar-wch-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "robbert229/lrr-portable",
+      "description": "A port of Lego Rock Raiders (1999) for modern systems. Currently supports Mac, Linux, and Windows",
+      "url": "https://github.com/robbert229/lrr-portable",
+      "review": "Required"
+    },
+    {
+      "repository": "matpdev/SaintSeiyaRecomp",
+      "description": "Native Linux port of Saint Seiya: The Hades (PS2) by static recompilation: Vulkan, 16:9, 60 Hz. Bring your own disc.",
+      "url": "https://github.com/matpdev/SaintSeiyaRecomp",
+      "review": "Required"
+    },
+    {
+      "repository": "ReCore-sys/layline",
+      "description": "Project Zomboid server in Rust",
+      "url": "https://github.com/ReCore-sys/layline",
+      "review": "Required"
+    },
+    {
+      "repository": "felipe-dos-santos81/fifa-96-re",
+      "description": "Reverse Engineer of Fifa96 Game",
+      "url": "https://github.com/felipe-dos-santos81/fifa-96-re",
+      "review": "Required"
+    },
+    {
+      "repository": "felipe-dos-santos81/primal-rage-re",
+      "description": "Reverse Engineer of Primal Rage Game",
+      "url": "https://github.com/felipe-dos-santos81/primal-rage-re",
+      "review": "Required"
+    },
+    {
+      "repository": "qad3n/b1.7.3-decomp-server",
+      "description": "Decompiled Minecraft Beta 1.7.3 server source and mappings",
+      "url": "https://github.com/qad3n/b1.7.3-decomp-server",
+      "review": "Required"
+    },
+    {
+      "repository": "qad3n/b1.7.3-decomp-client",
+      "description": "Decompiled Minecraft Beta 1.7.3 client source and mappings",
+      "url": "https://github.com/qad3n/b1.7.3-decomp-client",
+      "review": "Required"
+    },
+    {
+      "repository": "celsowm/vf2-decomp",
+      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
+      "url": "https://github.com/celsowm/vf2-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "wonst719/u5d",
+      "description": "Decompilation of Ultima V: Warriors of Destiny",
+      "url": "https://github.com/wonst719/u5d",
+      "review": "Required"
+    },
+    {
+      "repository": "Anti-Anti-Anit/th06-arm64",
+      "description": "Touhou 6: EoSD (th06) portable fork reworked for Linux ARM64 - built so I can play it on my Raspberry Pi 5. SDL2 + OpenGL, cross-compiled with aarch64-linux-gnu-g++.",
+      "url": "https://github.com/Anti-Anti-Anit/th06-arm64",
+      "review": "Required"
+    },
+    {
+      "repository": "agluszak/whizzardry-8",
+      "description": "Modernized Wizardry 8 based on https://github.com/agluszak/wizardry-8-decomp/",
+      "url": "https://github.com/agluszak/whizzardry-8",
+      "review": "Required"
+    },
+    {
+      "repository": "mdonaberger/hwh-decompiled",
+      "description": "A machine-assisted, preservation-focused decompilation and static recompilation effort for 'Hollywood High' (1996), by Theatrix Interactive. It runs natively on Windows, MacOS ARM64, and Linux (AppImage), and includes a clean-room re-implementation of a famous early TTS engine.",
+      "url": "https://github.com/mdonaberger/hwh-decompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
+      "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
+      "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "giacomozama/live-and-recompiled",
+      "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
+      "url": "https://github.com/giacomozama/live-and-recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "cookingwithsimon/Skate1Recompiled",
+      "description": "",
+      "url": "https://github.com/cookingwithsimon/Skate1Recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "suzuya-akari/ZeroesVPlayer",
+      "description": "PC版",
+      "url": "https://github.com/suzuya-akari/ZeroesVPlayer",
+      "review": "Required"
+    },
+    {
+      "repository": "rexelflip2-sudo/Call-of-Juarez-Xbox-360-Recomp",
+      "description": "A Recomp for Call of Juarez Xbox 360 (2007)",
+      "url": "https://github.com/rexelflip2-sudo/Call-of-Juarez-Xbox-360-Recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "daniiichan/Need-for-Speed-Underground-2-macOS",
+      "description": "Native macOS (Apple Silicon / Intel) port of Need for Speed: Underground 2 at 60 FPS using DXVK Native and MoltenVK",
+      "url": "https://github.com/daniiichan/Need-for-Speed-Underground-2-macOS",
+      "review": "Required"
+    },
+    {
+      "repository": "cookingwithsimon/Skate2Recompiled",
+      "description": "",
+      "url": "https://github.com/cookingwithsimon/Skate2Recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "BlackLineInteractive/nWiiURecomp",
+      "description": "Static recompilation and runtime toolkit for Nintendo Wii U (based on NWiiRecomp) to make native PC ports (and not only)",
+      "url": "https://github.com/BlackLineInteractive/nWiiURecomp",
+      "review": "Required"
+    },
+    {
+      "repository": "MegaGirlMyorra/agile_werehog",
+      "description": "Mod for Sonic Unleashed Recompiled to make the Werehog more enjoyable to control",
+      "url": "https://github.com/MegaGirlMyorra/agile_werehog",
+      "review": "Required"
+    },
+    {
+      "repository": "aayushborkar14/gdrive",
+      "description": "CLI for Google Drive",
+      "url": "https://github.com/aayushborkar14/gdrive",
+      "review": "Required"
+    }
+  ]
+}
