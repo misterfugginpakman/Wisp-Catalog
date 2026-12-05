@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T13:26:08.526973+00:00",
+  "checkedAt": "2026-12-05T19:14:06.788497+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -353,6 +353,18 @@
       "review": "Required"
     },
     {
+      "repository": "FastestMolasses/extermination-recomp",
+      "description": "Recompilation of the 2001 PS2 game",
+      "url": "https://github.com/FastestMolasses/extermination-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "url": "https://github.com/PaulCombal/mw2-recompiled",
+      "review": "Required"
+    },
+    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
@@ -362,12 +374,6 @@
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
-      "review": "Required"
-    },
-    {
-      "repository": "PaulCombal/mw2-recompiled",
-      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
-      "url": "https://github.com/PaulCombal/mw2-recompiled",
       "review": "Required"
     },
     {
@@ -434,12 +440,6 @@
       "repository": "Broly1/freekstyle-native-port",
       "description": "Unofficial native Linux port of Freekstyle (PS2) in Rust + Vulkan. No game data included; bring your own disc.",
       "url": "https://github.com/Broly1/freekstyle-native-port",
-      "review": "Required"
-    },
-    {
-      "repository": "FastestMolasses/extermination-recomp",
-      "description": "Recompilation of the 2001 PS2 game",
-      "url": "https://github.com/FastestMolasses/extermination-recomp",
       "review": "Required"
     },
     {
@@ -665,6 +665,12 @@
       "review": "Required"
     },
     {
+      "repository": "giacomozama/live-and-recompiled",
+      "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
+      "url": "https://github.com/giacomozama/live-and-recompiled",
+      "review": "Required"
+    },
+    {
       "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
       "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
@@ -680,12 +686,6 @@
       "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
       "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "giacomozama/live-and-recompiled",
-      "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
-      "url": "https://github.com/giacomozama/live-and-recompiled",
       "review": "Required"
     },
     {
