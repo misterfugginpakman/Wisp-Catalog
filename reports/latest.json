@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T01:47:10.199516+00:00",
+  "checkedAt": "2026-12-05T07:34:22.725233+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -347,6 +347,12 @@
   ],
   "candidates": [
     {
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
+      "review": "Required"
+    },
+    {
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
@@ -362,12 +368,6 @@
       "repository": "PaulCombal/mw2-recompiled",
       "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
       "url": "https://github.com/PaulCombal/mw2-recompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "valentderah/totk-pc-recomp",
-      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "url": "https://github.com/valentderah/totk-pc-recomp",
       "review": "Required"
     },
     {
@@ -527,6 +527,12 @@
       "review": "Required"
     },
     {
+      "repository": "Tatsh/resonance",
+      "description": "Reconstructed source of the PlayStation 2 game FreQuency.",
+      "url": "https://github.com/Tatsh/resonance",
+      "review": "Required"
+    },
+    {
       "repository": "Xeeynamo/sotn-decomp",
       "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
       "url": "https://github.com/Xeeynamo/sotn-decomp",
@@ -578,12 +584,6 @@
       "repository": "Tatsh/wavelength",
       "description": "Reconstructed source of the PlayStation 2 game Amplitude.",
       "url": "https://github.com/Tatsh/wavelength",
-      "review": "Required"
-    },
-    {
-      "repository": "Tatsh/resonance",
-      "description": "Reconstructed source of the PlayStation 2 game FreQuency.",
-      "url": "https://github.com/Tatsh/resonance",
       "review": "Required"
     },
     {
