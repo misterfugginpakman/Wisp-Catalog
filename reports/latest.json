@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T21:54:49.769780+00:00",
+  "checkedAt": "2026-12-05T01:47:10.199516+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -347,6 +347,12 @@
   ],
   "candidates": [
     {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
@@ -368,12 +374,6 @@
       "repository": "Shagg88/Athelas",
       "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
       "url": "https://github.com/Shagg88/Athelas",
-      "review": "Required"
-    },
-    {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
       "review": "Required"
     },
     {
@@ -527,6 +527,18 @@
       "review": "Required"
     },
     {
+      "repository": "Xeeynamo/sotn-decomp",
+      "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
+      "url": "https://github.com/Xeeynamo/sotn-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "Subarasheese/pes6decomp",
+      "description": "A decompilation of Pro Evolution Soccer 6 PS2 PAL (SLES-542.03)",
+      "url": "https://github.com/Subarasheese/pes6decomp",
+      "review": "Required"
+    },
+    {
       "repository": "doyaGu/Ballanced",
       "description": "The reversed code of Ballance.",
       "url": "https://github.com/doyaGu/Ballanced",
@@ -545,12 +557,6 @@
       "review": "Required"
     },
     {
-      "repository": "Subarasheese/pes6decomp",
-      "description": "A decompilation of Pro Evolution Soccer 6 PS2 PAL (SLES-542.03)",
-      "url": "https://github.com/Subarasheese/pes6decomp",
-      "review": "Required"
-    },
-    {
       "repository": "Tatsh/expert-xylophone",
       "description": "Expert xylophone.",
       "url": "https://github.com/Tatsh/expert-xylophone",
@@ -560,12 +566,6 @@
       "repository": "Tatsh/expert-satphone",
       "description": "Expert satellite phone.",
       "url": "https://github.com/Tatsh/expert-satphone",
-      "review": "Required"
-    },
-    {
-      "repository": "Xeeynamo/sotn-decomp",
-      "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
-      "url": "https://github.com/Xeeynamo/sotn-decomp",
       "review": "Required"
     },
     {
@@ -665,6 +665,12 @@
       "review": "Required"
     },
     {
+      "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+      "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
+      "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+      "review": "Required"
+    },
+    {
       "repository": "mdonaberger/hwh-decompiled",
       "description": "A machine-assisted, preservation-focused decompilation and static recompilation effort for 'Hollywood High' (1996), by Theatrix Interactive. It runs natively on Windows, MacOS ARM64, and Linux (AppImage), and includes a clean-room re-implementation of a famous early TTS engine.",
       "url": "https://github.com/mdonaberger/hwh-decompiled",
@@ -686,6 +692,12 @@
       "repository": "cookingwithsimon/Skate1Recompiled",
       "description": "",
       "url": "https://github.com/cookingwithsimon/Skate1Recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "8AE/mnsg-anchor",
+      "description": "Multiplayer client mod for Mystical Ninja Starring Goemon: Recompiled.",
+      "url": "https://github.com/8AE/mnsg-anchor",
       "review": "Required"
     },
     {
