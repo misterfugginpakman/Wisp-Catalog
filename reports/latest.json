@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T13:20:34.700153+00:00",
+  "checkedAt": "2026-12-06T19:14:34.003142+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "Shagg88/Athelas",
+      "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
+      "url": "https://github.com/Shagg88/Athelas",
+      "review": "Required"
+    },
+    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
@@ -355,12 +361,6 @@
       "repository": "catsandsoup/eod-recomp",
       "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
       "url": "https://github.com/catsandsoup/eod-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "Shagg88/Athelas",
-      "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
-      "url": "https://github.com/Shagg88/Athelas",
       "review": "Required"
     },
     {
@@ -664,6 +664,12 @@
       "review": "Required"
     },
     {
+      "repository": "mdonaberger/hwh-decompiled",
+      "description": "A machine-assisted, preservation-focused decompilation and static recompilation effort for 'Hollywood High' (1996), by Theatrix Interactive. It runs natively on Windows, MacOS ARM64, and Linux (AppImage), and includes a clean-room re-implementation of a famous early TTS engine.",
+      "url": "https://github.com/mdonaberger/hwh-decompiled",
+      "review": "Required"
+    },
+    {
       "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
       "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
@@ -679,12 +685,6 @@
       "repository": "giacomozama/live-and-recompiled",
       "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
       "url": "https://github.com/giacomozama/live-and-recompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "mdonaberger/hwh-decompiled",
-      "description": "A machine-assisted, preservation-focused decompilation and static recompilation effort for 'Hollywood High' (1996), by Theatrix Interactive. It runs natively on Windows, MacOS ARM64, and Linux (AppImage), and includes a clean-room re-implementation of a famous early TTS engine.",
-      "url": "https://github.com/mdonaberger/hwh-decompiled",
       "review": "Required"
     },
     {
