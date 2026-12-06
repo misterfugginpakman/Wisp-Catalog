@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T19:14:06.788497+00:00",
+  "checkedAt": "2026-12-06T01:32:56.671738+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -347,6 +347,12 @@
   ],
   "candidates": [
     {
+      "repository": "Shagg88/Athelas",
+      "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
+      "url": "https://github.com/Shagg88/Athelas",
+      "review": "Required"
+    },
+    {
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
@@ -374,12 +380,6 @@
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
-      "review": "Required"
-    },
-    {
-      "repository": "Shagg88/Athelas",
-      "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
-      "url": "https://github.com/Shagg88/Athelas",
       "review": "Required"
     },
     {
@@ -527,6 +527,18 @@
       "review": "Required"
     },
     {
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/expert-rotary-phone",
+      "description": "Expert Rotary Phone.",
+      "url": "https://github.com/Tatsh/expert-rotary-phone",
+      "review": "Required"
+    },
+    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
@@ -548,12 +560,6 @@
       "repository": "Subarasheese/pes6decomp",
       "description": "A decompilation of Pro Evolution Soccer 6 PS2 PAL (SLES-542.03)",
       "url": "https://github.com/Subarasheese/pes6decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "doyaGu/Ballanced",
-      "description": "The reversed code of Ballance.",
-      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
@@ -584,12 +590,6 @@
       "repository": "Tatsh/wavelength",
       "description": "Reconstructed source of the PlayStation 2 game Amplitude.",
       "url": "https://github.com/Tatsh/wavelength",
-      "review": "Required"
-    },
-    {
-      "repository": "Tatsh/expert-rotary-phone",
-      "description": "Expert Rotary Phone.",
-      "url": "https://github.com/Tatsh/expert-rotary-phone",
       "review": "Required"
     },
     {
@@ -665,15 +665,21 @@
       "review": "Required"
     },
     {
-      "repository": "giacomozama/live-and-recompiled",
-      "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
-      "url": "https://github.com/giacomozama/live-and-recompiled",
-      "review": "Required"
-    },
-    {
       "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
       "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "cosmo-jar/Singularity-recompiled",
+      "description": "Native recompiled port for android ",
+      "url": "https://github.com/cosmo-jar/Singularity-recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "giacomozama/live-and-recompiled",
+      "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
+      "url": "https://github.com/giacomozama/live-and-recompiled",
       "review": "Required"
     },
     {
