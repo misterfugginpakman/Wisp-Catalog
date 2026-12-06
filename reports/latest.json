@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T07:33:31.320247+00:00",
+  "checkedAt": "2026-12-06T13:20:34.700153+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -17,25 +17,24 @@
     {
       "id": "openrct2",
       "source": "GitHub",
-      "tag": "v0.5.7",
+      "tag": "v0.5.8",
       "assets": [
-        "OpenRCT2-v0.5.7-android.apk",
-        "OpenRCT2-v0.5.7-Linux-bookworm-x86_64.tar.gz",
-        "OpenRCT2-v0.5.7-Linux-noble-x86_64.tar.gz",
-        "OpenRCT2-v0.5.7-Linux-resolute-x86_64.tar.gz",
-        "OpenRCT2-v0.5.7-Linux-trixie-x86_64.tar.gz",
-        "OpenRCT2-v0.5.7-linux-x86_64.AppImage",
-        "OpenRCT2-v0.5.7-macos-universal.zip",
-        "OpenRCT2-v0.5.7-sha256sums.txt",
-        "OpenRCT2-v0.5.7-windows-installer-arm64.exe",
-        "OpenRCT2-v0.5.7-windows-installer-win32.exe",
-        "OpenRCT2-v0.5.7-windows-installer-x64.exe",
-        "OpenRCT2-v0.5.7-windows-portable-arm64.zip",
-        "OpenRCT2-v0.5.7-windows-portable-win32.zip",
-        "OpenRCT2-v0.5.7-windows-portable-x64.zip",
-        "OpenRCT2-v0.5.7-windows-symbols-arm64.zip",
-        "OpenRCT2-v0.5.7-windows-symbols-win32.zip",
-        "OpenRCT2-v0.5.7-windows-symbols-x64.zip"
+        "OpenRCT2-v0.5.8-android.apk",
+        "OpenRCT2-v0.5.8-Linux-noble-x86_64.tar.gz",
+        "OpenRCT2-v0.5.8-Linux-resolute-x86_64.tar.gz",
+        "OpenRCT2-v0.5.8-Linux-trixie-x86_64.tar.gz",
+        "OpenRCT2-v0.5.8-linux-x86_64.AppImage",
+        "OpenRCT2-v0.5.8-macos-universal.zip",
+        "OpenRCT2-v0.5.8-sha256sums.txt",
+        "OpenRCT2-v0.5.8-windows-installer-arm64.exe",
+        "OpenRCT2-v0.5.8-windows-installer-win32.exe",
+        "OpenRCT2-v0.5.8-windows-installer-x64.exe",
+        "OpenRCT2-v0.5.8-windows-portable-arm64.zip",
+        "OpenRCT2-v0.5.8-windows-portable-win32.zip",
+        "OpenRCT2-v0.5.8-windows-portable-x64.zip",
+        "OpenRCT2-v0.5.8-windows-symbols-arm64.zip",
+        "OpenRCT2-v0.5.8-windows-symbols-win32.zip",
+        "OpenRCT2-v0.5.8-windows-symbols-x64.zip"
       ],
       "error": null
     },
@@ -347,6 +346,18 @@
   ],
   "candidates": [
     {
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "catsandsoup/eod-recomp",
+      "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
+      "url": "https://github.com/catsandsoup/eod-recomp",
+      "review": "Required"
+    },
+    {
       "repository": "Shagg88/Athelas",
       "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
       "url": "https://github.com/Shagg88/Athelas",
@@ -371,12 +382,6 @@
       "review": "Required"
     },
     {
-      "repository": "valentderah/totk-pc-recomp",
-      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "url": "https://github.com/valentderah/totk-pc-recomp",
-      "review": "Required"
-    },
-    {
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
@@ -398,12 +403,6 @@
       "repository": "Wndwsqrrl/MLBBobble-recomp",
       "description": "Native Windows PC ports of the Xbox 360 games MLB Bobblehead Pros and MLB Bobblehead Battle, made with ReXGlue and static recompilation.",
       "url": "https://github.com/Wndwsqrrl/MLBBobble-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "catsandsoup/eod-recomp",
-      "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
-      "url": "https://github.com/catsandsoup/eod-recomp",
       "review": "Required"
     },
     {
@@ -527,6 +526,18 @@
       "review": "Required"
     },
     {
+      "repository": "celsowm/vf2-decomp",
+      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
+      "url": "https://github.com/celsowm/vf2-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "PipeKnight/drig-race-driver",
+      "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
+      "url": "https://github.com/PipeKnight/drig-race-driver",
+      "review": "Required"
+    },
+    {
       "repository": "doyaGu/Ballanced",
       "description": "The reversed code of Ballance.",
       "url": "https://github.com/doyaGu/Ballanced",
@@ -536,12 +547,6 @@
       "repository": "Tatsh/expert-rotary-phone",
       "description": "Expert Rotary Phone.",
       "url": "https://github.com/Tatsh/expert-rotary-phone",
-      "review": "Required"
-    },
-    {
-      "repository": "PipeKnight/drig-race-driver",
-      "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
-      "url": "https://github.com/PipeKnight/drig-race-driver",
       "review": "Required"
     },
     {
@@ -638,12 +643,6 @@
       "repository": "qad3n/b1.7.3-decomp-client",
       "description": "Decompiled Minecraft Beta 1.7.3 client source and mappings",
       "url": "https://github.com/qad3n/b1.7.3-decomp-client",
-      "review": "Required"
-    },
-    {
-      "repository": "celsowm/vf2-decomp",
-      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
-      "url": "https://github.com/celsowm/vf2-decomp",
       "review": "Required"
     },
     {
