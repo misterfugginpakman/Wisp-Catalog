@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T01:40:03.217616+00:00",
+  "checkedAt": "2026-12-07T07:56:51.495943+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -103,11 +103,11 @@
     {
       "id": "ship-harkinian",
       "source": "GitHub",
-      "tag": "9.3.1",
+      "tag": "9.3.2",
       "assets": [
-        "SoH-Dewey-Bravo-Mac.zip",
-        "SoH-Dewey-Bravo-Win64.zip",
-        "SoH-Dewey-Bravo.appimage"
+        "SoH-Dewey-Charlie-Mac.zip",
+        "SoH-Dewey-Charlie-Win64.zip",
+        "SoH-Dewey-Charlie.appimage"
       ],
       "error": null
     },
@@ -526,9 +526,9 @@
       "review": "Required"
     },
     {
-      "repository": "celsowm/vf2-decomp",
-      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
-      "url": "https://github.com/celsowm/vf2-decomp",
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
@@ -538,9 +538,9 @@
       "review": "Required"
     },
     {
-      "repository": "doyaGu/Ballanced",
-      "description": "The reversed code of Ballance.",
-      "url": "https://github.com/doyaGu/Ballanced",
+      "repository": "celsowm/vf2-decomp",
+      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
+      "url": "https://github.com/celsowm/vf2-decomp",
       "review": "Required"
     },
     {
@@ -679,6 +679,12 @@
       "repository": "mdonaberger/hwh-decompiled",
       "description": "A machine-assisted, preservation-focused decompilation and static recompilation effort for 'Hollywood High' (1996), by Theatrix Interactive. It runs natively on Windows, MacOS ARM64, and Linux (AppImage), and includes a clean-room re-implementation of a famous early TTS engine.",
       "url": "https://github.com/mdonaberger/hwh-decompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "andrlshk/nfshpr_nx2android",
+      "description": "Native ARM64 Android port of Need for Speed: Hot Pursuit Remastered (Switch) with Vulkan renderer, 60 FPS, and AAudio.",
+      "url": "https://github.com/andrlshk/nfshpr_nx2android",
       "review": "Required"
     },
     {
