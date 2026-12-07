@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T19:14:34.003142+00:00",
+  "checkedAt": "2026-12-07T01:40:03.217616+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,21 +346,9 @@
   ],
   "candidates": [
     {
-      "repository": "Shagg88/Athelas",
-      "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
-      "url": "https://github.com/Shagg88/Athelas",
-      "review": "Required"
-    },
-    {
-      "repository": "valentderah/totk-pc-recomp",
-      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "url": "https://github.com/valentderah/totk-pc-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "catsandsoup/eod-recomp",
-      "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
-      "url": "https://github.com/catsandsoup/eod-recomp",
+      "repository": "myaumura/BattleChess",
+      "description": "Unofficial C/C++ recompilation of Macintosh Battle Chess for macOS and Unix using SDL3.",
+      "url": "https://github.com/myaumura/BattleChess",
       "review": "Required"
     },
     {
@@ -370,9 +358,33 @@
       "review": "Required"
     },
     {
+      "repository": "Shagg88/Athelas",
+      "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
+      "url": "https://github.com/Shagg88/Athelas",
+      "review": "Required"
+    },
+    {
+      "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
+      "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
+      "url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "catsandsoup/eod-recomp",
+      "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
+      "url": "https://github.com/catsandsoup/eod-recomp",
+      "review": "Required"
+    },
+    {
       "repository": "PaulCombal/mw2-recompiled",
       "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
       "url": "https://github.com/PaulCombal/mw2-recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
       "review": "Required"
     },
     {
@@ -439,12 +451,6 @@
       "repository": "Broly1/freekstyle-native-port",
       "description": "Unofficial native Linux port of Freekstyle (PS2) in Rust + Vulkan. No game data included; bring your own disc.",
       "url": "https://github.com/Broly1/freekstyle-native-port",
-      "review": "Required"
-    },
-    {
-      "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
-      "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
-      "url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp",
       "review": "Required"
     },
     {
@@ -517,12 +523,6 @@
       "repository": "Jorge262007/FFTARecomp",
       "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a one-click installer.",
       "url": "https://github.com/Jorge262007/FFTARecomp",
-      "review": "Required"
-    },
-    {
-      "repository": "saulob/geometry-wars-retro-evolved-2-recompiled",
-      "description": "Geometry Wars: Retro Evolved 2 native PC port via static recompilation, with TRG launcher, high frame rates, local achievements and offline leaderboards",
-      "url": "https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled",
       "review": "Required"
     },
     {
@@ -658,21 +658,27 @@
       "review": "Required"
     },
     {
+      "repository": "saulob/geometry-wars-retro-evolved-2-recompiled",
+      "description": "Geometry Wars: Retro Evolved 2 native PC port via static recompilation, with TRG launcher, high frame rates, local achievements and offline leaderboards",
+      "url": "https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled",
+      "review": "Required"
+    },
+    {
       "repository": "agluszak/whizzardry-8",
       "description": "Modernized Wizardry 8 based on https://github.com/agluszak/wizardry-8-decomp/",
       "url": "https://github.com/agluszak/whizzardry-8",
       "review": "Required"
     },
     {
-      "repository": "mdonaberger/hwh-decompiled",
-      "description": "A machine-assisted, preservation-focused decompilation and static recompilation effort for 'Hollywood High' (1996), by Theatrix Interactive. It runs natively on Windows, MacOS ARM64, and Linux (AppImage), and includes a clean-room re-implementation of a famous early TTS engine.",
-      "url": "https://github.com/mdonaberger/hwh-decompiled",
-      "review": "Required"
-    },
-    {
       "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
       "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "mdonaberger/hwh-decompiled",
+      "description": "A machine-assisted, preservation-focused decompilation and static recompilation effort for 'Hollywood High' (1996), by Theatrix Interactive. It runs natively on Windows, MacOS ARM64, and Linux (AppImage), and includes a clean-room re-implementation of a famous early TTS engine.",
+      "url": "https://github.com/mdonaberger/hwh-decompiled",
       "review": "Required"
     },
     {
