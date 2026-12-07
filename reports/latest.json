@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T13:41:56.252933+00:00",
+  "checkedAt": "2026-12-07T19:45:08.239529+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,9 +346,9 @@
   ],
   "candidates": [
     {
-      "repository": "myaumura/BattleChess",
-      "description": "Unofficial C/C++ recompilation of Macintosh Battle Chess for macOS and Unix using SDL3.",
-      "url": "https://github.com/myaumura/BattleChess",
+      "repository": "FastestMolasses/extermination-recomp",
+      "description": "Recompilation of the 2001 PS2 game",
+      "url": "https://github.com/FastestMolasses/extermination-recomp",
       "review": "Required"
     },
     {
@@ -358,21 +358,27 @@
       "review": "Required"
     },
     {
+      "repository": "elipp/ctr-rs",
+      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
+      "url": "https://github.com/elipp/ctr-rs",
+      "review": "Required"
+    },
+    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
       "review": "Required"
     },
     {
-      "repository": "catsandsoup/eod-recomp",
-      "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
-      "url": "https://github.com/catsandsoup/eod-recomp",
+      "repository": "myaumura/BattleChess",
+      "description": "Unofficial C/C++ recompilation of Macintosh Battle Chess for macOS and Unix using SDL3.",
+      "url": "https://github.com/myaumura/BattleChess",
       "review": "Required"
     },
     {
-      "repository": "FastestMolasses/extermination-recomp",
-      "description": "Recompilation of the 2001 PS2 game",
-      "url": "https://github.com/FastestMolasses/extermination-recomp",
+      "repository": "catsandsoup/eod-recomp",
+      "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
+      "url": "https://github.com/catsandsoup/eod-recomp",
       "review": "Required"
     },
     {
@@ -397,12 +403,6 @@
       "repository": "PaulCombal/mw2-recompiled",
       "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
       "url": "https://github.com/PaulCombal/mw2-recompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "elipp/ctr-rs",
-      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
-      "url": "https://github.com/elipp/ctr-rs",
       "review": "Required"
     },
     {
@@ -526,15 +526,15 @@
       "review": "Required"
     },
     {
-      "repository": "celsowm/vf2-decomp",
-      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
-      "url": "https://github.com/celsowm/vf2-decomp",
-      "review": "Required"
-    },
-    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
+      "review": "Required"
+    },
+    {
+      "repository": "celsowm/vf2-decomp",
+      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
+      "url": "https://github.com/celsowm/vf2-decomp",
       "review": "Required"
     },
     {
@@ -670,6 +670,12 @@
       "review": "Required"
     },
     {
+      "repository": "cosmo-jar/Singularity-recompiled",
+      "description": "Native recompiled port for android ",
+      "url": "https://github.com/cosmo-jar/Singularity-recompiled",
+      "review": "Required"
+    },
+    {
       "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
       "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
@@ -685,12 +691,6 @@
       "repository": "andrlshk/nfshpr_nx2android",
       "description": "Native ARM64 Android port of Need for Speed: Hot Pursuit Remastered (Switch) with Vulkan renderer, 60 FPS, and AAudio.",
       "url": "https://github.com/andrlshk/nfshpr_nx2android",
-      "review": "Required"
-    },
-    {
-      "repository": "cosmo-jar/Singularity-recompiled",
-      "description": "Native recompiled port for android ",
-      "url": "https://github.com/cosmo-jar/Singularity-recompiled",
       "review": "Required"
     },
     {
