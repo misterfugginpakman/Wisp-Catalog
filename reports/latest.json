@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T07:56:51.495943+00:00",
+  "checkedAt": "2026-12-07T13:41:56.252933+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -352,33 +352,9 @@
       "review": "Required"
     },
     {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "Shagg88/Athelas",
-      "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
-      "url": "https://github.com/Shagg88/Athelas",
-      "review": "Required"
-    },
-    {
-      "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
-      "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
-      "url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "catsandsoup/eod-recomp",
-      "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
-      "url": "https://github.com/catsandsoup/eod-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "PaulCombal/mw2-recompiled",
-      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
-      "url": "https://github.com/PaulCombal/mw2-recompiled",
+      "repository": "Berny23/slingshot-animals-recomp",
+      "description": "Unofficial static recompilation of Rovio's old Android Angry Birds games (+ mods) for Linux, Windows, macOS, 64-bit Android and Nintendo Switch (homebrew). Games: Classic, Seasons, Rio, Space, Star Wars, Star Wars 2, Stella.",
+      "url": "https://github.com/Berny23/slingshot-animals-recomp",
       "review": "Required"
     },
     {
@@ -388,9 +364,39 @@
       "review": "Required"
     },
     {
+      "repository": "catsandsoup/eod-recomp",
+      "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
+      "url": "https://github.com/catsandsoup/eod-recomp",
+      "review": "Required"
+    },
+    {
       "repository": "FastestMolasses/extermination-recomp",
       "description": "Recompilation of the 2001 PS2 game",
       "url": "https://github.com/FastestMolasses/extermination-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "Shagg88/Athelas",
+      "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
+      "url": "https://github.com/Shagg88/Athelas",
+      "review": "Required"
+    },
+    {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
+      "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
+      "url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "url": "https://github.com/PaulCombal/mw2-recompiled",
       "review": "Required"
     },
     {
@@ -415,12 +421,6 @@
       "repository": "Wndwsqrrl/MLBBobble-recomp",
       "description": "Native Windows PC ports of the Xbox 360 games MLB Bobblehead Pros and MLB Bobblehead Battle, made with ReXGlue and static recompilation.",
       "url": "https://github.com/Wndwsqrrl/MLBBobble-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "Berny23/slingshot-animals-recomp",
-      "description": "Unofficial static recompilation of Rovio's old Android Angry Birds games (+ mods) for Linux, Windows, macOS, 64-bit Android and Nintendo Switch (homebrew). Games: Classic, Seasons, Rio, Space, Star Wars, Star Wars 2, Stella.",
-      "url": "https://github.com/Berny23/slingshot-animals-recomp",
       "review": "Required"
     },
     {
@@ -526,9 +526,9 @@
       "review": "Required"
     },
     {
-      "repository": "doyaGu/Ballanced",
-      "description": "The reversed code of Ballance.",
-      "url": "https://github.com/doyaGu/Ballanced",
+      "repository": "celsowm/vf2-decomp",
+      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
+      "url": "https://github.com/celsowm/vf2-decomp",
       "review": "Required"
     },
     {
@@ -538,9 +538,9 @@
       "review": "Required"
     },
     {
-      "repository": "celsowm/vf2-decomp",
-      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
-      "url": "https://github.com/celsowm/vf2-decomp",
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
