@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T07:41:30.049341+00:00",
+  "checkedAt": "2026-12-08T13:38:25.616113+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,9 +346,15 @@
   ],
   "candidates": [
     {
-      "repository": "undecuple/project-pyrrhus",
-      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-      "url": "https://github.com/undecuple/project-pyrrhus",
+      "repository": "FastestMolasses/extermination-recomp",
+      "description": "Recompilation of the 2001 PS2 game",
+      "url": "https://github.com/FastestMolasses/extermination-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "ifBars/goldeneye-rs",
+      "description": "Independent native Windows Rust rewrite of GoldenEye 007 for Wii (2010). Bring your own game image. Work in progress.",
+      "url": "https://github.com/ifBars/goldeneye-rs",
       "review": "Required"
     },
     {
@@ -358,21 +364,21 @@
       "review": "Required"
     },
     {
-      "repository": "PaulCombal/mw2-recompiled",
-      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
-      "url": "https://github.com/PaulCombal/mw2-recompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "FastestMolasses/extermination-recomp",
-      "description": "Recompilation of the 2001 PS2 game",
-      "url": "https://github.com/FastestMolasses/extermination-recomp",
-      "review": "Required"
-    },
-    {
       "repository": "Berny23/slingshot-animals-recomp",
       "description": "Unofficial static recompilation of Rovio's old Android Angry Birds games (+ mods) for Linux, Windows, macOS, 64-bit Android and Nintendo Switch (homebrew). Games: Classic, Seasons, Rio, Space, Star Wars, Star Wars 2, Stella.",
       "url": "https://github.com/Berny23/slingshot-animals-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "undecuple/project-pyrrhus",
+      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+      "url": "https://github.com/undecuple/project-pyrrhus",
+      "review": "Required"
+    },
+    {
+      "repository": "PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "url": "https://github.com/PaulCombal/mw2-recompiled",
       "review": "Required"
     },
     {
@@ -520,12 +526,6 @@
       "review": "Required"
     },
     {
-      "repository": "Jorge262007/FFTARecomp",
-      "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a one-click installer.",
-      "url": "https://github.com/Jorge262007/FFTARecomp",
-      "review": "Required"
-    },
-    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
@@ -664,9 +664,9 @@
       "review": "Required"
     },
     {
-      "repository": "agluszak/whizzardry-8",
-      "description": "Modernized Wizardry 8 based on https://github.com/agluszak/wizardry-8-decomp/",
-      "url": "https://github.com/agluszak/whizzardry-8",
+      "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
+      "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
+      "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
       "review": "Required"
     },
     {
@@ -697,12 +697,6 @@
       "repository": "giacomozama/live-and-recompiled",
       "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
       "url": "https://github.com/giacomozama/live-and-recompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
-      "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
-      "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
       "review": "Required"
     },
     {
