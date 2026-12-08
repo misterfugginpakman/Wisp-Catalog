@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T19:45:08.239529+00:00",
+  "checkedAt": "2026-12-08T01:38:58.507197+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,24 @@
   ],
   "candidates": [
     {
+      "repository": "undecuple/project-pyrrhus",
+      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+      "url": "https://github.com/undecuple/project-pyrrhus",
+      "review": "Required"
+    },
+    {
+      "repository": "myaumura/BattleChess",
+      "description": "Unofficial C/C++ recompilation of Macintosh Battle Chess for macOS and Unix using SDL3.",
+      "url": "https://github.com/myaumura/BattleChess",
+      "review": "Required"
+    },
+    {
+      "repository": "PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "url": "https://github.com/PaulCombal/mw2-recompiled",
+      "review": "Required"
+    },
+    {
       "repository": "FastestMolasses/extermination-recomp",
       "description": "Recompilation of the 2001 PS2 game",
       "url": "https://github.com/FastestMolasses/extermination-recomp",
@@ -370,12 +388,6 @@
       "review": "Required"
     },
     {
-      "repository": "myaumura/BattleChess",
-      "description": "Unofficial C/C++ recompilation of Macintosh Battle Chess for macOS and Unix using SDL3.",
-      "url": "https://github.com/myaumura/BattleChess",
-      "review": "Required"
-    },
-    {
       "repository": "catsandsoup/eod-recomp",
       "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
       "url": "https://github.com/catsandsoup/eod-recomp",
@@ -388,6 +400,12 @@
       "review": "Required"
     },
     {
+      "repository": "nekomancer01/DarkSoulsPS2",
+      "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
+      "url": "https://github.com/nekomancer01/DarkSoulsPS2",
+      "review": "Required"
+    },
+    {
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
@@ -397,24 +415,6 @@
       "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
       "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
       "url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "PaulCombal/mw2-recompiled",
-      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
-      "url": "https://github.com/PaulCombal/mw2-recompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "undecuple/project-pyrrhus",
-      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-      "url": "https://github.com/undecuple/project-pyrrhus",
-      "review": "Required"
-    },
-    {
-      "repository": "nekomancer01/DarkSoulsPS2",
-      "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
-      "url": "https://github.com/nekomancer01/DarkSoulsPS2",
       "review": "Required"
     },
     {
@@ -526,15 +526,21 @@
       "review": "Required"
     },
     {
+      "repository": "celsowm/vf2-decomp",
+      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
+      "url": "https://github.com/celsowm/vf2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
       "review": "Required"
     },
     {
-      "repository": "celsowm/vf2-decomp",
-      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
-      "url": "https://github.com/celsowm/vf2-decomp",
+      "repository": "Xeeynamo/sotn-decomp",
+      "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
+      "url": "https://github.com/Xeeynamo/sotn-decomp",
       "review": "Required"
     },
     {
@@ -553,12 +559,6 @@
       "repository": "Tatsh/resonance",
       "description": "Reconstructed source of the PlayStation 2 game FreQuency.",
       "url": "https://github.com/Tatsh/resonance",
-      "review": "Required"
-    },
-    {
-      "repository": "Xeeynamo/sotn-decomp",
-      "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
-      "url": "https://github.com/Xeeynamo/sotn-decomp",
       "review": "Required"
     },
     {
