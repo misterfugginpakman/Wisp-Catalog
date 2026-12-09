@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T19:22:49.813091+00:00",
+  "checkedAt": "2026-12-09T01:40:24.407823+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -352,6 +352,18 @@
       "review": "Required"
     },
     {
+      "repository": "ifBars/goldeneye-rs",
+      "description": "Independent native Windows Rust rewrite of GoldenEye 007 for Wii (2010). Bring your own game image. Work in progress.",
+      "url": "https://github.com/ifBars/goldeneye-rs",
+      "review": "Required"
+    },
+    {
+      "repository": "elipp/ctr-rs",
+      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
+      "url": "https://github.com/elipp/ctr-rs",
+      "review": "Required"
+    },
+    {
       "repository": "FastestMolasses/extermination-recomp",
       "description": "Recompilation of the 2001 PS2 game",
       "url": "https://github.com/FastestMolasses/extermination-recomp",
@@ -361,12 +373,6 @@
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "ifBars/goldeneye-rs",
-      "description": "Independent native Windows Rust rewrite of GoldenEye 007 for Wii (2010). Bring your own game image. Work in progress.",
-      "url": "https://github.com/ifBars/goldeneye-rs",
       "review": "Required"
     },
     {
@@ -391,12 +397,6 @@
       "repository": "PaulCombal/mw2-recompiled",
       "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
       "url": "https://github.com/PaulCombal/mw2-recompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "elipp/ctr-rs",
-      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
-      "url": "https://github.com/elipp/ctr-rs",
       "review": "Required"
     },
     {
