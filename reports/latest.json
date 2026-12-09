@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T14:02:24.272052+00:00",
+  "checkedAt": "2026-12-09T19:26:50.592903+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
+      "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
+      "url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp",
+      "review": "Required"
+    },
+    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
@@ -415,12 +421,6 @@
       "repository": "nekomancer01/DarkSoulsPS2",
       "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
       "url": "https://github.com/nekomancer01/DarkSoulsPS2",
-      "review": "Required"
-    },
-    {
-      "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
-      "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
-      "url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp",
       "review": "Required"
     },
     {
@@ -532,6 +532,18 @@
       "review": "Required"
     },
     {
+      "repository": "Tatsh/wavelength",
+      "description": "Reconstructed source of the PlayStation 2 game Amplitude.",
+      "url": "https://github.com/Tatsh/wavelength",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/coastline",
+      "description": "Reconstructed source of the Nintendo 64 game Top Gear Rally.",
+      "url": "https://github.com/Tatsh/coastline",
+      "review": "Required"
+    },
+    {
       "repository": "celsowm/vf2-decomp",
       "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
       "url": "https://github.com/celsowm/vf2-decomp",
@@ -583,18 +595,6 @@
       "repository": "Tatsh/expert-satphone",
       "description": "Expert satellite phone.",
       "url": "https://github.com/Tatsh/expert-satphone",
-      "review": "Required"
-    },
-    {
-      "repository": "Tatsh/coastline",
-      "description": "Reconstructed source of the Nintendo 64 game Top Gear Rally.",
-      "url": "https://github.com/Tatsh/coastline",
-      "review": "Required"
-    },
-    {
-      "repository": "Tatsh/wavelength",
-      "description": "Reconstructed source of the PlayStation 2 game Amplitude.",
-      "url": "https://github.com/Tatsh/wavelength",
       "review": "Required"
     },
     {
