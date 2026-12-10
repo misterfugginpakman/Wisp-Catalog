@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T19:26:50.592903+00:00",
+  "checkedAt": "2026-12-10T02:02:56.309559+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,15 +346,27 @@
   ],
   "candidates": [
     {
-      "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
-      "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
-      "url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp",
+      "repository": "undecuple/project-pyrrhus",
+      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+      "url": "https://github.com/undecuple/project-pyrrhus",
       "review": "Required"
     },
     {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "elipp/ctr-rs",
+      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
+      "url": "https://github.com/elipp/ctr-rs",
+      "review": "Required"
+    },
+    {
+      "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
+      "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
+      "url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp",
       "review": "Required"
     },
     {
@@ -367,12 +379,6 @@
       "repository": "ifBars/goldeneye-rs",
       "description": "Independent native Windows Rust rewrite of GoldenEye 007 for Wii (2010). Bring your own game image. Work in progress.",
       "url": "https://github.com/ifBars/goldeneye-rs",
-      "review": "Required"
-    },
-    {
-      "repository": "elipp/ctr-rs",
-      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
-      "url": "https://github.com/elipp/ctr-rs",
       "review": "Required"
     },
     {
@@ -391,12 +397,6 @@
       "repository": "Berny23/slingshot-animals-recomp",
       "description": "Unofficial static recompilation of Rovio's old Android Angry Birds games (+ mods) for Linux, Windows, macOS, 64-bit Android and Nintendo Switch (homebrew). Games: Classic, Seasons, Rio, Space, Star Wars, Star Wars 2, Stella.",
       "url": "https://github.com/Berny23/slingshot-animals-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "undecuple/project-pyrrhus",
-      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-      "url": "https://github.com/undecuple/project-pyrrhus",
       "review": "Required"
     },
     {
@@ -664,27 +664,27 @@
       "review": "Required"
     },
     {
-      "repository": "giacomozama/live-and-recompiled",
-      "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
-      "url": "https://github.com/giacomozama/live-and-recompiled",
-      "review": "Required"
-    },
-    {
       "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
       "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
       "review": "Required"
     },
     {
-      "repository": "cosmo-jar/Singularity-recompiled",
-      "description": "Native recompiled port for android ",
-      "url": "https://github.com/cosmo-jar/Singularity-recompiled",
-      "review": "Required"
-    },
-    {
       "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
       "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "giacomozama/live-and-recompiled",
+      "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
+      "url": "https://github.com/giacomozama/live-and-recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "cosmo-jar/Singularity-recompiled",
+      "description": "Native recompiled port for android ",
+      "url": "https://github.com/cosmo-jar/Singularity-recompiled",
       "review": "Required"
     },
     {
