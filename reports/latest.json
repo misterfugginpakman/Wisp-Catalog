@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T02:02:56.309559+00:00",
+  "checkedAt": "2026-12-10T08:24:14.517502+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -352,6 +352,12 @@
       "review": "Required"
     },
     {
+      "repository": "ifBars/goldeneye-rs",
+      "description": "Independent native Windows Rust rewrite of GoldenEye 007 for Wii (2010). Bring your own game image. Work in progress.",
+      "url": "https://github.com/ifBars/goldeneye-rs",
+      "review": "Required"
+    },
+    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
@@ -373,12 +379,6 @@
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "ifBars/goldeneye-rs",
-      "description": "Independent native Windows Rust rewrite of GoldenEye 007 for Wii (2010). Bring your own game image. Work in progress.",
-      "url": "https://github.com/ifBars/goldeneye-rs",
       "review": "Required"
     },
     {
@@ -409,12 +409,6 @@
       "repository": "catsandsoup/eod-recomp",
       "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
       "url": "https://github.com/catsandsoup/eod-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "Shagg88/Athelas",
-      "description": "Play The Return of the King (PC and Xbox) and The Two Towers (Xbox) on a modern PC",
-      "url": "https://github.com/Shagg88/Athelas",
       "review": "Required"
     },
     {
@@ -526,9 +520,21 @@
       "review": "Required"
     },
     {
+      "repository": "Jorge262007/FFTARecomp",
+      "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a one-click installer.",
+      "url": "https://github.com/Jorge262007/FFTARecomp",
+      "review": "Required"
+    },
+    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/expert-satphone",
+      "description": "Expert satellite phone.",
+      "url": "https://github.com/Tatsh/expert-satphone",
       "review": "Required"
     },
     {
@@ -589,12 +595,6 @@
       "repository": "Tatsh/expert-xylophone",
       "description": "Expert xylophone.",
       "url": "https://github.com/Tatsh/expert-xylophone",
-      "review": "Required"
-    },
-    {
-      "repository": "Tatsh/expert-satphone",
-      "description": "Expert satellite phone.",
-      "url": "https://github.com/Tatsh/expert-satphone",
       "review": "Required"
     },
     {
