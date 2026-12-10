@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T14:09:59.820090+00:00",
+  "checkedAt": "2026-12-10T19:48:53.178747+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,9 +346,33 @@
   ],
   "candidates": [
     {
+      "repository": "FastestMolasses/extermination-recomp",
+      "description": "Recompilation of the 2001 PS2 game",
+      "url": "https://github.com/FastestMolasses/extermination-recomp",
+      "review": "Required"
+    },
+    {
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "url": "https://github.com/PaulCombal/mw2-recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "myaumura/BattleChess",
+      "description": "Unofficial C/C++ recompilation of Macintosh Battle Chess for macOS and Unix using SDL3.",
+      "url": "https://github.com/myaumura/BattleChess",
       "review": "Required"
     },
     {
@@ -364,12 +388,6 @@
       "review": "Required"
     },
     {
-      "repository": "valentderah/totk-pc-recomp",
-      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "url": "https://github.com/valentderah/totk-pc-recomp",
-      "review": "Required"
-    },
-    {
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
@@ -382,33 +400,15 @@
       "review": "Required"
     },
     {
-      "repository": "FastestMolasses/extermination-recomp",
-      "description": "Recompilation of the 2001 PS2 game",
-      "url": "https://github.com/FastestMolasses/extermination-recomp",
-      "review": "Required"
-    },
-    {
       "repository": "nekomancer01/DarkSoulsPS2",
       "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
       "url": "https://github.com/nekomancer01/DarkSoulsPS2",
       "review": "Required"
     },
     {
-      "repository": "myaumura/BattleChess",
-      "description": "Unofficial C/C++ recompilation of Macintosh Battle Chess for macOS and Unix using SDL3.",
-      "url": "https://github.com/myaumura/BattleChess",
-      "review": "Required"
-    },
-    {
       "repository": "Berny23/slingshot-animals-recomp",
       "description": "Unofficial static recompilation of Rovio's old Android Angry Birds games (+ mods) for Linux, Windows, macOS, 64-bit Android and Nintendo Switch (homebrew). Games: Classic, Seasons, Rio, Space, Star Wars, Star Wars 2, Stella.",
       "url": "https://github.com/Berny23/slingshot-animals-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "PaulCombal/mw2-recompiled",
-      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
-      "url": "https://github.com/PaulCombal/mw2-recompiled",
       "review": "Required"
     },
     {
