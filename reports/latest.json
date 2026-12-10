@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T08:24:14.517502+00:00",
+  "checkedAt": "2026-12-10T14:09:59.820090+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "undecuple/project-pyrrhus",
       "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
       "url": "https://github.com/undecuple/project-pyrrhus",
@@ -376,15 +382,15 @@
       "review": "Required"
     },
     {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
-      "review": "Required"
-    },
-    {
       "repository": "FastestMolasses/extermination-recomp",
       "description": "Recompilation of the 2001 PS2 game",
       "url": "https://github.com/FastestMolasses/extermination-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "nekomancer01/DarkSoulsPS2",
+      "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
+      "url": "https://github.com/nekomancer01/DarkSoulsPS2",
       "review": "Required"
     },
     {
@@ -409,12 +415,6 @@
       "repository": "catsandsoup/eod-recomp",
       "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
       "url": "https://github.com/catsandsoup/eod-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "nekomancer01/DarkSoulsPS2",
-      "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
-      "url": "https://github.com/nekomancer01/DarkSoulsPS2",
       "review": "Required"
     },
     {
@@ -532,6 +532,12 @@
       "review": "Required"
     },
     {
+      "repository": "Tatsh/expert-xylophone",
+      "description": "Expert xylophone.",
+      "url": "https://github.com/Tatsh/expert-xylophone",
+      "review": "Required"
+    },
+    {
       "repository": "Tatsh/expert-satphone",
       "description": "Expert satellite phone.",
       "url": "https://github.com/Tatsh/expert-satphone",
@@ -589,12 +595,6 @@
       "repository": "XSauroxPlayer/CrazyDrake-Revived",
       "description": "Native C + SDL3 port of Crazy Drake for modern Windows, rebuilt from the retail executable with Ghidra",
       "url": "https://github.com/XSauroxPlayer/CrazyDrake-Revived",
-      "review": "Required"
-    },
-    {
-      "repository": "Tatsh/expert-xylophone",
-      "description": "Expert xylophone.",
-      "url": "https://github.com/Tatsh/expert-xylophone",
       "review": "Required"
     },
     {
@@ -664,6 +664,18 @@
       "review": "Required"
     },
     {
+      "repository": "andrlshk/bpr_nx2android",
+      "description": "Native Android port of Burnout Paradise Remastered (Switch) built on nx2android. Features Vulkan BDA/Bindless rendering, adaptive touch HUD, FSR 1.0, and custom launcher.",
+      "url": "https://github.com/andrlshk/bpr_nx2android",
+      "review": "Required"
+    },
+    {
+      "repository": "andrlshk/nfshpr_nx2android",
+      "description": "Native ARM64 Android port of Need for Speed: Hot Pursuit Remastered (Switch) with Vulkan renderer, 60 FPS, and AAudio.",
+      "url": "https://github.com/andrlshk/nfshpr_nx2android",
+      "review": "Required"
+    },
+    {
       "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
       "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
@@ -691,12 +703,6 @@
       "repository": "mdonaberger/hwh-decompiled",
       "description": "A machine-assisted, preservation-focused decompilation and static recompilation effort for 'Hollywood High' (1996), by Theatrix Interactive. It runs natively on Windows, MacOS ARM64, and Linux (AppImage), and includes a clean-room re-implementation of a famous early TTS engine.",
       "url": "https://github.com/mdonaberger/hwh-decompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "andrlshk/nfshpr_nx2android",
-      "description": "Native ARM64 Android port of Need for Speed: Hot Pursuit Remastered (Switch) with Vulkan renderer, 60 FPS, and AAudio.",
-      "url": "https://github.com/andrlshk/nfshpr_nx2android",
       "review": "Required"
     },
     {
