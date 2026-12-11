@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T08:11:08.275151+00:00",
+  "checkedAt": "2026-12-11T13:59:18.563474+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "fazrigading/bigolbass2-recomp",
+      "description": "[WIP] Big Ol' Bass 2 game from Playstation 1 Recompilation Project",
+      "url": "https://github.com/fazrigading/bigolbass2-recomp",
+      "review": "Required"
+    },
+    {
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
@@ -520,15 +526,15 @@
       "review": "Required"
     },
     {
-      "repository": "Jorge262007/FFTARecomp",
-      "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a one-click installer.",
-      "url": "https://github.com/Jorge262007/FFTARecomp",
-      "review": "Required"
-    },
-    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
+      "review": "Required"
+    },
+    {
+      "repository": "mmzret/rmz3",
+      "description": "WIP: Decompilation of Megaman Zero 3(Japan)",
+      "url": "https://github.com/mmzret/rmz3",
       "review": "Required"
     },
     {
@@ -655,12 +661,6 @@
       "repository": "Anti-Anti-Anit/th06-arm64",
       "description": "Touhou 6: EoSD (th06) portable fork reworked for Linux ARM64 - built so I can play it on my Raspberry Pi 5. SDL2 + OpenGL, cross-compiled with aarch64-linux-gnu-g++.",
       "url": "https://github.com/Anti-Anti-Anit/th06-arm64",
-      "review": "Required"
-    },
-    {
-      "repository": "saulob/geometry-wars-retro-evolved-2-recompiled",
-      "description": "Geometry Wars: Retro Evolved 2 native PC port via static recompilation, with TRG launcher, high frame rates, local achievements and offline leaderboards",
-      "url": "https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled",
       "review": "Required"
     },
     {
