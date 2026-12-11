@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T02:00:11.700999+00:00",
+  "checkedAt": "2026-12-11T08:11:08.275151+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "FastestMolasses/extermination-recomp",
       "description": "Recompilation of the 2001 PS2 game",
       "url": "https://github.com/FastestMolasses/extermination-recomp",
@@ -361,12 +367,6 @@
       "repository": "PaulCombal/mw2-recompiled",
       "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
       "url": "https://github.com/PaulCombal/mw2-recompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
       "review": "Required"
     },
     {
@@ -532,6 +532,12 @@
       "review": "Required"
     },
     {
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
       "repository": "Tatsh/expert-xylophone",
       "description": "Expert xylophone.",
       "url": "https://github.com/Tatsh/expert-xylophone",
@@ -565,12 +571,6 @@
       "repository": "Xeeynamo/sotn-decomp",
       "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
       "url": "https://github.com/Xeeynamo/sotn-decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "doyaGu/Ballanced",
-      "description": "The reversed code of Ballance.",
-      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
