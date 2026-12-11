@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T19:48:53.178747+00:00",
+  "checkedAt": "2026-12-11T02:00:11.700999+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -352,6 +352,18 @@
       "review": "Required"
     },
     {
+      "repository": "undecuple/project-pyrrhus",
+      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+      "url": "https://github.com/undecuple/project-pyrrhus",
+      "review": "Required"
+    },
+    {
+      "repository": "PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "url": "https://github.com/PaulCombal/mw2-recompiled",
+      "review": "Required"
+    },
+    {
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
@@ -364,21 +376,9 @@
       "review": "Required"
     },
     {
-      "repository": "PaulCombal/mw2-recompiled",
-      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
-      "url": "https://github.com/PaulCombal/mw2-recompiled",
-      "review": "Required"
-    },
-    {
       "repository": "myaumura/BattleChess",
       "description": "Unofficial C/C++ recompilation of Macintosh Battle Chess for macOS and Unix using SDL3.",
       "url": "https://github.com/myaumura/BattleChess",
-      "review": "Required"
-    },
-    {
-      "repository": "undecuple/project-pyrrhus",
-      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-      "url": "https://github.com/undecuple/project-pyrrhus",
       "review": "Required"
     },
     {
@@ -598,15 +598,15 @@
       "review": "Required"
     },
     {
-      "repository": "OpenGangstar/gangstar-wch-decomp",
-      "description": "Decompilation of Gangstar: West Coast Hustle (Gameloft, 2009, Android) — native ARM library, 4,661 game functions",
-      "url": "https://github.com/OpenGangstar/gangstar-wch-decomp",
-      "review": "Required"
-    },
-    {
       "repository": "robbert229/lrr-portable",
       "description": "A port of Lego Rock Raiders (1999) for modern systems. Currently supports Mac, Linux, and Windows",
       "url": "https://github.com/robbert229/lrr-portable",
+      "review": "Required"
+    },
+    {
+      "repository": "OpenGangstar/gangstar-wch-decomp",
+      "description": "Decompilation of Gangstar: West Coast Hustle (Gameloft, 2009, Android) — native ARM library, 4,661 game functions",
+      "url": "https://github.com/OpenGangstar/gangstar-wch-decomp",
       "review": "Required"
     },
     {
