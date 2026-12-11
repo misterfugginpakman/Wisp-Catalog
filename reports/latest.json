@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T13:59:18.563474+00:00",
+  "checkedAt": "2026-12-11T19:45:11.952393+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,9 +346,27 @@
   ],
   "candidates": [
     {
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "url": "https://github.com/PaulCombal/mw2-recompiled",
+      "review": "Required"
+    },
+    {
       "repository": "fazrigading/bigolbass2-recomp",
-      "description": "[WIP] Big Ol' Bass 2 game from Playstation 1 Recompilation Project",
+      "description": "Big Ol' Bass 2 PS1 (SLUS-01259) Recompilation Project for Windows and Linux",
       "url": "https://github.com/fazrigading/bigolbass2-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "GeReV/superkof-decomp",
+      "description": "A source reconstruction of Super Kof, a 1991 MS-DOS action game by Udi and Yuval Aharoni",
+      "url": "https://github.com/GeReV/superkof-decomp",
       "review": "Required"
     },
     {
@@ -367,18 +385,6 @@
       "repository": "undecuple/project-pyrrhus",
       "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
       "url": "https://github.com/undecuple/project-pyrrhus",
-      "review": "Required"
-    },
-    {
-      "repository": "PaulCombal/mw2-recompiled",
-      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
-      "url": "https://github.com/PaulCombal/mw2-recompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "valentderah/totk-pc-recomp",
-      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "url": "https://github.com/valentderah/totk-pc-recomp",
       "review": "Required"
     },
     {
@@ -520,15 +526,15 @@
       "review": "Required"
     },
     {
-      "repository": "GABRIELNNK/Bigodao",
-      "description": "A static recompilation study and native port of Wario Land: Super Mario Land 3 with native widescreen support, 3D gameplay (experimental), mods support for HD tile and remastered music.",
-      "url": "https://github.com/GABRIELNNK/Bigodao",
-      "review": "Required"
-    },
-    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
+      "review": "Required"
+    },
+    {
+      "repository": "celsowm/vf2-decomp",
+      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
+      "url": "https://github.com/celsowm/vf2-decomp",
       "review": "Required"
     },
     {
@@ -565,12 +571,6 @@
       "repository": "Tatsh/coastline",
       "description": "Reconstructed source of the Nintendo 64 game Top Gear Rally.",
       "url": "https://github.com/Tatsh/coastline",
-      "review": "Required"
-    },
-    {
-      "repository": "celsowm/vf2-decomp",
-      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
-      "url": "https://github.com/celsowm/vf2-decomp",
       "review": "Required"
     },
     {
@@ -655,12 +655,6 @@
       "repository": "wonst719/u5d",
       "description": "Decompilation of Ultima V: Warriors of Destiny",
       "url": "https://github.com/wonst719/u5d",
-      "review": "Required"
-    },
-    {
-      "repository": "Anti-Anti-Anit/th06-arm64",
-      "description": "Touhou 6: EoSD (th06) portable fork reworked for Linux ARM64 - built so I can play it on my Raspberry Pi 5. SDL2 + OpenGL, cross-compiled with aarch64-linux-gnu-g++.",
-      "url": "https://github.com/Anti-Anti-Anit/th06-arm64",
       "review": "Required"
     },
     {
