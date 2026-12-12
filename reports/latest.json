@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T13:41:15.609531+00:00",
+  "checkedAt": "2026-12-12T19:33:26.160962+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
+      "review": "Required"
+    },
+    {
       "repository": "catsandsoup/eod-recomp",
       "description": "The definitive modern remaster of Test Drive: Eve of Destruction. Recompiled natively for Apple Silicon & PC delivering 4K+ supersampling, uncapped draw distances, persistent track wreckage, new vehicles, new game modes, custom soundtrack streaming, and (soon )instant online netplay.",
       "url": "https://github.com/catsandsoup/eod-recomp",
@@ -355,12 +361,6 @@
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
-      "review": "Required"
-    },
-    {
-      "repository": "valentderah/totk-pc-recomp",
-      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "url": "https://github.com/valentderah/totk-pc-recomp",
       "review": "Required"
     },
     {
@@ -526,15 +526,21 @@
       "review": "Required"
     },
     {
+      "repository": "celsowm/vf2-decomp",
+      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
+      "url": "https://github.com/celsowm/vf2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
       "review": "Required"
     },
     {
-      "repository": "celsowm/vf2-decomp",
-      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
-      "url": "https://github.com/celsowm/vf2-decomp",
+      "repository": "purkkafi/pokegen",
+      "description": "fire red with randomly generated pokémon",
+      "url": "https://github.com/purkkafi/pokegen",
       "review": "Required"
     },
     {
@@ -652,9 +658,9 @@
       "review": "Required"
     },
     {
-      "repository": "wonst719/u5d",
-      "description": "Decompilation of Ultima V: Warriors of Destiny",
-      "url": "https://github.com/wonst719/u5d",
+      "repository": "giacomozama/live-and-recompiled",
+      "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
+      "url": "https://github.com/giacomozama/live-and-recompiled",
       "review": "Required"
     },
     {
@@ -679,12 +685,6 @@
       "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
       "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "giacomozama/live-and-recompiled",
-      "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
-      "url": "https://github.com/giacomozama/live-and-recompiled",
       "review": "Required"
     },
     {
