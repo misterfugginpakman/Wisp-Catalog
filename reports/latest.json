@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-11T19:45:11.952393+00:00",
+  "checkedAt": "2026-12-12T01:58:19.606515+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -538,15 +538,15 @@
       "review": "Required"
     },
     {
-      "repository": "mmzret/rmz3",
-      "description": "WIP: Decompilation of Megaman Zero 3(Japan)",
-      "url": "https://github.com/mmzret/rmz3",
-      "review": "Required"
-    },
-    {
       "repository": "doyaGu/Ballanced",
       "description": "The reversed code of Ballance.",
       "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
+      "repository": "mmzret/rmz3",
+      "description": "WIP: Decompilation of Megaman Zero 3(Japan)",
+      "url": "https://github.com/mmzret/rmz3",
       "review": "Required"
     },
     {
@@ -658,15 +658,15 @@
       "review": "Required"
     },
     {
-      "repository": "andrlshk/bpr_nx2android",
-      "description": "Native Android port of Burnout Paradise Remastered (Switch) built on nx2android. Features Vulkan BDA/Bindless rendering, adaptive touch HUD, FSR 1.0, and custom launcher.",
-      "url": "https://github.com/andrlshk/bpr_nx2android",
-      "review": "Required"
-    },
-    {
       "repository": "andrlshk/nfshpr_nx2android",
       "description": "Native ARM64 Android port of Need for Speed: Hot Pursuit Remastered (Switch) with Vulkan renderer, 60 FPS, and AAudio.",
       "url": "https://github.com/andrlshk/nfshpr_nx2android",
+      "review": "Required"
+    },
+    {
+      "repository": "andrlshk/bpr_nx2android",
+      "description": "Native Android port of Burnout Paradise Remastered (Switch) built on nx2android. Features Vulkan BDA/Bindless rendering, adaptive touch HUD, FSR 1.0, and custom launcher.",
+      "url": "https://github.com/andrlshk/bpr_nx2android",
       "review": "Required"
     },
     {
