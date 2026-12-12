@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-12T01:58:19.606515+00:00",
+  "checkedAt": "2026-12-12T07:57:36.342295+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -526,21 +526,27 @@
       "review": "Required"
     },
     {
-      "repository": "PipeKnight/drig-race-driver",
-      "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
-      "url": "https://github.com/PipeKnight/drig-race-driver",
-      "review": "Required"
-    },
-    {
       "repository": "celsowm/vf2-decomp",
       "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
       "url": "https://github.com/celsowm/vf2-decomp",
       "review": "Required"
     },
     {
+      "repository": "PipeKnight/drig-race-driver",
+      "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
+      "url": "https://github.com/PipeKnight/drig-race-driver",
+      "review": "Required"
+    },
+    {
       "repository": "doyaGu/Ballanced",
       "description": "The reversed code of Ballance.",
       "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/resonance",
+      "description": "Reconstructed source of the PlayStation 2 game FreQuency.",
+      "url": "https://github.com/Tatsh/resonance",
       "review": "Required"
     },
     {
@@ -583,12 +589,6 @@
       "repository": "Tatsh/expert-rotary-phone",
       "description": "Expert Rotary Phone.",
       "url": "https://github.com/Tatsh/expert-rotary-phone",
-      "review": "Required"
-    },
-    {
-      "repository": "Tatsh/resonance",
-      "description": "Reconstructed source of the PlayStation 2 game FreQuency.",
-      "url": "https://github.com/Tatsh/resonance",
       "review": "Required"
     },
     {
