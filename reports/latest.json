@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T02:00:41.198251+00:00",
+  "checkedAt": "2026-12-13T08:20:23.193887+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -352,6 +352,12 @@
       "review": "Required"
     },
     {
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
+      "review": "Required"
+    },
+    {
       "repository": "GeReV/superkof-decomp",
       "description": "A source reconstruction of Super Kof, a 1991 MS-DOS action game by Udi and Yuval Aharoni",
       "url": "https://github.com/GeReV/superkof-decomp",
@@ -367,12 +373,6 @@
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
-      "review": "Required"
-    },
-    {
-      "repository": "valentderah/totk-pc-recomp",
-      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "url": "https://github.com/valentderah/totk-pc-recomp",
       "review": "Required"
     },
     {
