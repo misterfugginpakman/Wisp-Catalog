@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T02:02:16.044798+00:00",
+  "checkedAt": "2026-12-14T08:49:58.136252+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,15 +346,21 @@
   ],
   "candidates": [
     {
-      "repository": "elipp/ctr-rs",
-      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
-      "url": "https://github.com/elipp/ctr-rs",
-      "review": "Required"
-    },
-    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "elipp/ctr-rs",
+      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
+      "url": "https://github.com/elipp/ctr-rs",
       "review": "Required"
     },
     {
@@ -385,12 +391,6 @@
       "repository": "fazrigading/bigolbass2-recomp",
       "description": "Big Ol' Bass 2 PS1 (SLUS-01259) Recompilation Project for Windows and Linux",
       "url": "https://github.com/fazrigading/bigolbass2-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
       "review": "Required"
     },
     {
