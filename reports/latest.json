@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-13T19:32:17.647928+00:00",
+  "checkedAt": "2026-12-14T02:02:16.044798+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,12 +346,6 @@
   ],
   "candidates": [
     {
-      "repository": "PaulCombal/mw2-recompiled",
-      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
-      "url": "https://github.com/PaulCombal/mw2-recompiled",
-      "review": "Required"
-    },
-    {
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
@@ -361,6 +355,12 @@
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "url": "https://github.com/PaulCombal/mw2-recompiled",
       "review": "Required"
     },
     {
@@ -526,9 +526,9 @@
       "review": "Required"
     },
     {
-      "repository": "itasimo/Pursuit-Force-Decomp",
-      "description": "Decompilation of  Pursuit Force",
-      "url": "https://github.com/itasimo/Pursuit-Force-Decomp",
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
@@ -538,15 +538,15 @@
       "review": "Required"
     },
     {
-      "repository": "celsowm/vf2-decomp",
-      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
-      "url": "https://github.com/celsowm/vf2-decomp",
+      "repository": "itasimo/Pursuit-Force-Decomp",
+      "description": "Decompilation of  Pursuit Force",
+      "url": "https://github.com/itasimo/Pursuit-Force-Decomp",
       "review": "Required"
     },
     {
-      "repository": "doyaGu/Ballanced",
-      "description": "The reversed code of Ballance.",
-      "url": "https://github.com/doyaGu/Ballanced",
+      "repository": "celsowm/vf2-decomp",
+      "description": "Clean-room, non-matching C decompilation project for Virtua Fighter 2 Version 2.1 (Sega Model 2 / i960)",
+      "url": "https://github.com/celsowm/vf2-decomp",
       "review": "Required"
     },
     {
