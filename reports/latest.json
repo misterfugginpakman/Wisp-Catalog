@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T01:28:42.159711+00:00",
+  "checkedAt": "2026-12-16T07:19:16.150528+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "PaulCombal/mw2-recompiled",
       "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
       "url": "https://github.com/PaulCombal/mw2-recompiled",
@@ -355,12 +361,6 @@
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
-      "review": "Required"
-    },
-    {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
       "review": "Required"
     },
     {
@@ -526,9 +526,9 @@
       "review": "Required"
     },
     {
-      "repository": "doyaGu/Ballanced",
-      "description": "The reversed code of Ballance.",
-      "url": "https://github.com/doyaGu/Ballanced",
+      "repository": "Xeeynamo/sotn-decomp",
+      "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
+      "url": "https://github.com/Xeeynamo/sotn-decomp",
       "review": "Required"
     },
     {
@@ -538,9 +538,9 @@
       "review": "Required"
     },
     {
-      "repository": "Xeeynamo/sotn-decomp",
-      "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
-      "url": "https://github.com/Xeeynamo/sotn-decomp",
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
