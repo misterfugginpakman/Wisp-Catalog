@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T13:17:22.303847+00:00",
+  "checkedAt": "2026-12-17T19:01:42.193913+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -352,15 +352,15 @@
       "review": "Required"
     },
     {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
-      "review": "Required"
-    },
-    {
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
+      "review": "Required"
+    },
+    {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
       "review": "Required"
     },
     {
