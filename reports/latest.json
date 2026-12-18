@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T19:01:42.193913+00:00",
+  "checkedAt": "2026-12-18T01:18:01.943178+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,9 +346,15 @@
   ],
   "candidates": [
     {
-      "repository": "valentderah/totk-pc-recomp",
-      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "url": "https://github.com/valentderah/totk-pc-recomp",
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "GeReV/superkof-decomp",
+      "description": "A source reconstruction of Super Kof, a 1991 MS-DOS action game by Udi and Yuval Aharoni",
+      "url": "https://github.com/GeReV/superkof-decomp",
       "review": "Required"
     },
     {
@@ -358,9 +364,9 @@
       "review": "Required"
     },
     {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
       "review": "Required"
     },
     {
@@ -379,12 +385,6 @@
       "repository": "nekomancer01/DarkSoulsPS2",
       "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
       "url": "https://github.com/nekomancer01/DarkSoulsPS2",
-      "review": "Required"
-    },
-    {
-      "repository": "GeReV/superkof-decomp",
-      "description": "A source reconstruction of Super Kof, a 1991 MS-DOS action game by Udi and Yuval Aharoni",
-      "url": "https://github.com/GeReV/superkof-decomp",
       "review": "Required"
     },
     {
@@ -532,15 +532,15 @@
       "review": "Required"
     },
     {
-      "repository": "Tatsh/expert-xylophone",
-      "description": "Expert xylophone.",
-      "url": "https://github.com/Tatsh/expert-xylophone",
-      "review": "Required"
-    },
-    {
       "repository": "doyaGu/Ballanced",
       "description": "The reversed code of Ballance.",
       "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/expert-xylophone",
+      "description": "Expert xylophone.",
+      "url": "https://github.com/Tatsh/expert-xylophone",
       "review": "Required"
     },
     {
@@ -655,6 +655,12 @@
       "repository": "qad3n/b1.7.3-decomp-server",
       "description": "Decompiled Minecraft Beta 1.7.3 server source and mappings",
       "url": "https://github.com/qad3n/b1.7.3-decomp-server",
+      "review": "Required"
+    },
+    {
+      "repository": "Otakinho-Radiscal/Nacho-recomp",
+      "description": "Native PC port of Doritos Crash Course (Xbox 360 XBLA) via static recompilation with ReXGlue, with working Xbox 360 avatars. Bring your own game files.",
+      "url": "https://github.com/Otakinho-Radiscal/Nacho-recomp",
       "review": "Required"
     },
     {
