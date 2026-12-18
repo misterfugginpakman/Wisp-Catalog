@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T07:24:04.479505+00:00",
+  "checkedAt": "2026-12-18T13:12:36.443434+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
+      "review": "Required"
+    },
+    {
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
@@ -361,12 +367,6 @@
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
-      "review": "Required"
-    },
-    {
-      "repository": "valentderah/totk-pc-recomp",
-      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "url": "https://github.com/valentderah/totk-pc-recomp",
       "review": "Required"
     },
     {
@@ -532,6 +532,18 @@
       "review": "Required"
     },
     {
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/resonance",
+      "description": "Reconstructed source of the PlayStation 2 game FreQuency.",
+      "url": "https://github.com/Tatsh/resonance",
+      "review": "Required"
+    },
+    {
       "repository": "Tatsh/expert-satphone",
       "description": "Expert satellite phone.",
       "url": "https://github.com/Tatsh/expert-satphone",
@@ -550,12 +562,6 @@
       "review": "Required"
     },
     {
-      "repository": "Tatsh/resonance",
-      "description": "Reconstructed source of the PlayStation 2 game FreQuency.",
-      "url": "https://github.com/Tatsh/resonance",
-      "review": "Required"
-    },
-    {
       "repository": "Tatsh/expert-xylophone",
       "description": "Expert xylophone.",
       "url": "https://github.com/Tatsh/expert-xylophone",
@@ -565,12 +571,6 @@
       "repository": "Tatsh/coastline",
       "description": "Reconstructed source of the Nintendo 64 game Top Gear Rally.",
       "url": "https://github.com/Tatsh/coastline",
-      "review": "Required"
-    },
-    {
-      "repository": "doyaGu/Ballanced",
-      "description": "The reversed code of Ballance.",
-      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
