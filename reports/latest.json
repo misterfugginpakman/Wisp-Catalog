@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T13:12:36.443434+00:00",
+  "checkedAt": "2026-12-18T19:04:17.818753+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -352,6 +352,12 @@
       "review": "Required"
     },
     {
+      "repository": "elipp/ctr-rs",
+      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
+      "url": "https://github.com/elipp/ctr-rs",
+      "review": "Required"
+    },
+    {
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
@@ -361,12 +367,6 @@
       "repository": "GeReV/superkof-decomp",
       "description": "A source reconstruction of Super Kof, a 1991 MS-DOS action game by Udi and Yuval Aharoni",
       "url": "https://github.com/GeReV/superkof-decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "elipp/ctr-rs",
-      "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
-      "url": "https://github.com/elipp/ctr-rs",
       "review": "Required"
     },
     {
