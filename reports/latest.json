@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T01:17:23.435680+00:00",
+  "checkedAt": "2026-12-19T07:08:21.213964+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "CharlotteCross1998/awesome-game-decompilations",
       "description": "A curated list of awesome game decompilations, recompilations and disassemblies.",
       "url": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
@@ -361,12 +367,6 @@
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
-      "review": "Required"
-    },
-    {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
       "review": "Required"
     },
     {
@@ -526,15 +526,15 @@
       "review": "Required"
     },
     {
-      "repository": "themuffinator/ThreewaveQ3A-reverse",
-      "description": "Reverse engineering & source reconstruction of ThreewaveQ3A v1.7 for Quake III Arena (CTF, CaptureStrike, Classic CTF, Portal, Arena & UIE) — 100% byte-for-byte parity",
-      "url": "https://github.com/themuffinator/ThreewaveQ3A-reverse",
-      "review": "Required"
-    },
-    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
+      "review": "Required"
+    },
+    {
+      "repository": "themuffinator/ThreewaveQ3A-reverse",
+      "description": "Reverse engineering & source reconstruction of ThreewaveQ3A v1.7 for Quake III Arena (CTF, CaptureStrike, Classic CTF, Portal, Arena & UIE) — 100% byte-for-byte parity",
+      "url": "https://github.com/themuffinator/ThreewaveQ3A-reverse",
       "review": "Required"
     },
     {
