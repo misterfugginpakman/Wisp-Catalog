@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T07:08:21.213964+00:00",
+  "checkedAt": "2026-12-19T13:02:08.360348+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -253,7 +253,7 @@
     {
       "id": "openttd",
       "source": "GitHub",
-      "tag": "15.3",
+      "tag": "16.0",
       "assets": [],
       "error": null
     },
@@ -346,27 +346,27 @@
   ],
   "candidates": [
     {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "CharlotteCross1998/awesome-game-decompilations",
-      "description": "A curated list of awesome game decompilations, recompilations and disassemblies.",
-      "url": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
-      "review": "Required"
-    },
-    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
       "review": "Required"
     },
     {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "elipp/ctr-rs",
       "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
       "url": "https://github.com/elipp/ctr-rs",
+      "review": "Required"
+    },
+    {
+      "repository": "CharlotteCross1998/awesome-game-decompilations",
+      "description": "A curated list of awesome game decompilations, recompilations and disassemblies.",
+      "url": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
       "review": "Required"
     },
     {
@@ -532,15 +532,21 @@
       "review": "Required"
     },
     {
-      "repository": "themuffinator/ThreewaveQ3A-reverse",
-      "description": "Reverse engineering & source reconstruction of ThreewaveQ3A v1.7 for Quake III Arena (CTF, CaptureStrike, Classic CTF, Portal, Arena & UIE) — 100% byte-for-byte parity",
-      "url": "https://github.com/themuffinator/ThreewaveQ3A-reverse",
+      "repository": "loopyd/bof3-decompilation",
+      "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
+      "url": "https://github.com/loopyd/bof3-decompilation",
       "review": "Required"
     },
     {
       "repository": "doyaGu/Ballanced",
       "description": "The reversed code of Ballance.",
       "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
+      "repository": "themuffinator/ThreewaveQ3A-reverse",
+      "description": "Reverse engineering & source reconstruction of ThreewaveQ3A v1.7 for Quake III Arena (CTF, CaptureStrike, Classic CTF, Portal, Arena & UIE) — 100% byte-for-byte parity",
+      "url": "https://github.com/themuffinator/ThreewaveQ3A-reverse",
       "review": "Required"
     },
     {
@@ -649,12 +655,6 @@
       "repository": "felipe-dos-santos81/fifa-96-re",
       "description": "Reverse Engineer of Fifa96 Game",
       "url": "https://github.com/felipe-dos-santos81/fifa-96-re",
-      "review": "Required"
-    },
-    {
-      "repository": "felipe-dos-santos81/primal-rage-re",
-      "description": "Reverse Engineer of Primal Rage Game",
-      "url": "https://github.com/felipe-dos-santos81/primal-rage-re",
       "review": "Required"
     },
     {
