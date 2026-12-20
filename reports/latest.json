@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T18:55:59.551086+00:00",
+  "checkedAt": "2026-12-20T01:16:03.486391+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -103,11 +103,11 @@
     {
       "id": "ship-harkinian",
       "source": "GitHub",
-      "tag": "9.3.2",
+      "tag": "9.3.3",
       "assets": [
-        "SoH-Dewey-Charlie-Mac.zip",
-        "SoH-Dewey-Charlie-Win64.zip",
-        "SoH-Dewey-Charlie.appimage"
+        "SoH-Dewey-Delta-Mac.zip",
+        "SoH-Dewey-Delta-Win64.zip",
+        "SoH-Dewey-Delta.appimage"
       ],
       "error": null
     },
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "PaulCombal/mw2-recompiled",
       "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
       "url": "https://github.com/PaulCombal/mw2-recompiled",
@@ -355,12 +361,6 @@
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
       "review": "Required"
     },
     {
@@ -526,12 +526,6 @@
       "review": "Required"
     },
     {
-      "repository": "loopyd/bof3-decompilation",
-      "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
-      "url": "https://github.com/loopyd/bof3-decompilation",
-      "review": "Required"
-    },
-    {
       "repository": "Nerver-zip/mini-car-racing-decomp",
       "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
       "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
@@ -541,6 +535,12 @@
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
+      "review": "Required"
+    },
+    {
+      "repository": "loopyd/bof3-decompilation",
+      "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
+      "url": "https://github.com/loopyd/bof3-decompilation",
       "review": "Required"
     },
     {
@@ -661,6 +661,12 @@
       "repository": "ReCore-sys/layline",
       "description": "Project Zomboid server in Rust",
       "url": "https://github.com/ReCore-sys/layline",
+      "review": "Required"
+    },
+    {
+      "repository": "spacefarergames/Rayman264RecompHD",
+      "description": "Rayman 2 HD Recomp 1.0 — automatic Upscayl Lite textures, reactive foliage and enhanced environments. Unofficial PC fork.",
+      "url": "https://github.com/spacefarergames/Rayman264RecompHD",
       "review": "Required"
     },
     {
