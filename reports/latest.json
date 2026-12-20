@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-20T13:06:48.661224+00:00",
+  "checkedAt": "2026-12-20T19:01:37.519361+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "OpenPhantom/OpenPhantom",
+      "description": "Star Wars Episode I: The Phantom Menace (1999) PC modernized with online co-op multiplayer for up to 4 players. Play on Windows 10/11, Steam Deck and Proton with a modern installer, widescreen and ultrawide support, uncapped FPS, FOV fixes, improved controls, restored music and video, engine reimplementation and modding tools.",
+      "url": "https://github.com/OpenPhantom/OpenPhantom",
+      "review": "Required"
+    },
+    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
@@ -517,12 +523,6 @@
       "repository": "rzrbld/vurus",
       "description": "unofficial port of Vyruz: Destruction of the Untel Empire",
       "url": "https://github.com/rzrbld/vurus",
-      "review": "Required"
-    },
-    {
-      "repository": "GABRIELNNK/Bigodao",
-      "description": "A static recompilation study and native port of Wario Land: Super Mario Land 3 with native widescreen support, 3D gameplay (experimental), mods support for HD tile and remastered music.",
-      "url": "https://github.com/GABRIELNNK/Bigodao",
       "review": "Required"
     },
     {
