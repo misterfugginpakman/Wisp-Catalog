@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T07:42:32.852930+00:00",
+  "checkedAt": "2026-12-21T13:22:41.368466+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,18 @@
   ],
   "candidates": [
     {
+      "repository": "GeReV/superkof-decomp",
+      "description": "A source reconstruction of Super Kof (Hebrew: סופר קוף), a 1991 MS-DOS action game by Udi and Yuval Aharoni",
+      "url": "https://github.com/GeReV/superkof-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "GeReV/skate-decomp",
+      "description": "A source reconstruction of The Skateboard Kid (Hebrew: נער הסקייטבורד), a 1992 MS-DOS game by Udi and Yuval Aharoni",
+      "url": "https://github.com/GeReV/skate-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
@@ -391,12 +403,6 @@
       "repository": "CharlotteCross1998/awesome-game-decompilations",
       "description": "A curated list of awesome game decompilations, recompilations and disassemblies.",
       "url": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
-      "review": "Required"
-    },
-    {
-      "repository": "GeReV/superkof-decomp",
-      "description": "A source reconstruction of Super Kof, a 1991 MS-DOS action game by Udi and Yuval Aharoni",
-      "url": "https://github.com/GeReV/superkof-decomp",
       "review": "Required"
     },
     {
@@ -517,12 +523,6 @@
       "repository": "rzrbld/ReConflict",
       "description": "Community ARM64 port for Conflict: Desert Storm using static recompilation, SDL2 and OpenGL ES. Players supply their own game.",
       "url": "https://github.com/rzrbld/ReConflict",
-      "review": "Required"
-    },
-    {
-      "repository": "rzrbld/The-ReThing",
-      "description": "The ReThing — ARM64 Linux port of The Thing (2002), using static recompilation, SDL2 and OpenGL ES. Users supply their own game files.",
-      "url": "https://github.com/rzrbld/The-ReThing",
       "review": "Required"
     },
     {
@@ -658,12 +658,6 @@
       "review": "Required"
     },
     {
-      "repository": "matpdev/SaintSeiyaRecomp",
-      "description": "Native Linux port of Saint Seiya: The Hades (PS2) by static recompilation: Vulkan, 16:9, 60 Hz. Bring your own disc.",
-      "url": "https://github.com/matpdev/SaintSeiyaRecomp",
-      "review": "Required"
-    },
-    {
       "repository": "giacomozama/live-and-recompiled",
       "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
       "url": "https://github.com/giacomozama/live-and-recompiled",
@@ -739,6 +733,12 @@
       "repository": "8AE/mnsg-anchor",
       "description": "Multiplayer client mod for Mystical Ninja Starring Goemon: Recompiled.",
       "url": "https://github.com/8AE/mnsg-anchor",
+      "review": "Required"
+    },
+    {
+      "repository": "rzrbld/The-ReThing",
+      "description": "The ReThing — ARM64 Linux port of The Thing (2002), using static recompilation, SDL2 and OpenGL ES. Users supply their own game files.",
+      "url": "https://github.com/rzrbld/The-ReThing",
       "review": "Required"
     },
     {
