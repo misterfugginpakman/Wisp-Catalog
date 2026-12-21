@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T01:45:41.761200+00:00",
+  "checkedAt": "2026-12-21T07:42:32.852930+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,18 @@
   ],
   "candidates": [
     {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "undecuple/project-pyrrhus",
+      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+      "url": "https://github.com/undecuple/project-pyrrhus",
+      "review": "Required"
+    },
+    {
       "repository": "OpenPhantom/OpenPhantom",
       "description": "Star Wars Episode I: The Phantom Menace (1999) PC modernized with online co-op multiplayer for up to 4 players. Play on Windows 10/11, Steam Deck and Proton with a modern installer, widescreen and ultrawide support, uncapped FPS, FOV fixes, improved controls, restored music and video, engine reimplementation and modding tools.",
       "url": "https://github.com/OpenPhantom/OpenPhantom",
@@ -361,12 +373,6 @@
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
       "review": "Required"
     },
     {
@@ -391,12 +397,6 @@
       "repository": "GeReV/superkof-decomp",
       "description": "A source reconstruction of Super Kof, a 1991 MS-DOS action game by Udi and Yuval Aharoni",
       "url": "https://github.com/GeReV/superkof-decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "undecuple/project-pyrrhus",
-      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-      "url": "https://github.com/undecuple/project-pyrrhus",
       "review": "Required"
     },
     {
@@ -646,6 +646,12 @@
       "review": "Required"
     },
     {
+      "repository": "SWFplayer/Star-Warfare-2",
+      "description": "Decompilation of Star Warfare 2 by Freyr Games, 2014, Android",
+      "url": "https://github.com/SWFplayer/Star-Warfare-2",
+      "review": "Required"
+    },
+    {
       "repository": "OpenGangstar/gangstar-wch-decomp",
       "description": "Decompilation of Gangstar: West Coast Hustle (Gameloft, 2009, Android) — native ARM library, 4,661 game functions",
       "url": "https://github.com/OpenGangstar/gangstar-wch-decomp",
@@ -661,6 +667,12 @@
       "repository": "giacomozama/live-and-recompiled",
       "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
       "url": "https://github.com/giacomozama/live-and-recompiled",
+      "review": "Required"
+    },
+    {
+      "repository": "GC-Guy-Recomp/GC2PC",
+      "description": "Turns your own GameCube games into native Windows programs (static recompilation)",
+      "url": "https://github.com/GC-Guy-Recomp/GC2PC",
       "review": "Required"
     },
     {
