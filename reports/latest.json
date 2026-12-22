@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T19:05:55.511477+00:00",
+  "checkedAt": "2026-12-22T01:24:32.750573+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,24 @@
   ],
   "candidates": [
     {
+      "repository": "Broly1/freekstyle-native-port",
+      "description": "Unofficial native Linux port of Freekstyle (PS2) in Rust + Vulkan. No game data included; bring your own disc.",
+      "url": "https://github.com/Broly1/freekstyle-native-port",
+      "review": "Required"
+    },
+    {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "undecuple/project-pyrrhus",
+      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+      "url": "https://github.com/undecuple/project-pyrrhus",
+      "review": "Required"
+    },
+    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
@@ -367,18 +385,6 @@
       "repository": "GeReV/skate-decomp",
       "description": "A source reconstruction of The Skateboard Kid (Hebrew: נער הסקייטבורד), a 1992 MS-DOS game by Udi and Yuval Aharoni",
       "url": "https://github.com/GeReV/skate-decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "undecuple/project-pyrrhus",
-      "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
-      "url": "https://github.com/undecuple/project-pyrrhus",
       "review": "Required"
     },
     {
@@ -478,12 +484,6 @@
       "review": "Required"
     },
     {
-      "repository": "Broly1/freekstyle-native-port",
-      "description": "Unofficial native Linux port of Freekstyle (PS2) in Rust + Vulkan. No game data included; bring your own disc.",
-      "url": "https://github.com/Broly1/freekstyle-native-port",
-      "review": "Required"
-    },
-    {
       "repository": "BlackLineInteractive/FerrariVirtualRace-MacOS-Port",
       "description": "Native macOS port of Ferrari Virtual Race (2009) & Ray Tracing mod",
       "url": "https://github.com/BlackLineInteractive/FerrariVirtualRace-MacOS-Port",
@@ -532,27 +532,27 @@
       "review": "Required"
     },
     {
-      "repository": "Nerver-zip/mini-car-racing-decomp",
-      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
-      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
-      "review": "Required"
-    },
-    {
       "repository": "loopyd/bof3-decompilation",
       "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
       "url": "https://github.com/loopyd/bof3-decompilation",
       "review": "Required"
     },
     {
-      "repository": "doyaGu/Ballanced",
-      "description": "The reversed code of Ballance.",
-      "url": "https://github.com/doyaGu/Ballanced",
+      "repository": "Nerver-zip/mini-car-racing-decomp",
+      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
+      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
       "review": "Required"
     },
     {
       "repository": "Xeeynamo/sotn-decomp",
       "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
       "url": "https://github.com/Xeeynamo/sotn-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
