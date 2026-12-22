@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T07:28:09.806829+00:00",
+  "checkedAt": "2026-12-22T13:19:34.781426+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "ifBars/goldeneye-rs",
+      "description": "Independent native Windows Rust rewrite of GoldenEye 007 for Wii (2010). Bring your own game image. Work in progress.",
+      "url": "https://github.com/ifBars/goldeneye-rs",
+      "review": "Required"
+    },
+    {
       "repository": "GABRIELNNK/Bigodao",
       "description": "A static recompilation study and native port of Wario Land: Super Mario Land 3 with native widescreen support, 3D gameplay (experimental), mods support for HD tile and remastered music.",
       "url": "https://github.com/GABRIELNNK/Bigodao",
@@ -442,12 +448,6 @@
       "review": "Required"
     },
     {
-      "repository": "ifBars/goldeneye-rs",
-      "description": "Independent native Windows Rust rewrite of GoldenEye 007 for Wii (2010). Bring your own game image. Work in progress.",
-      "url": "https://github.com/ifBars/goldeneye-rs",
-      "review": "Required"
-    },
-    {
       "repository": "xPXavierx/bleach-soul-resurreccion-recomp",
       "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
       "url": "https://github.com/xPXavierx/bleach-soul-resurreccion-recomp",
@@ -526,15 +526,21 @@
       "review": "Required"
     },
     {
-      "repository": "PipeKnight/drig-race-driver",
-      "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
-      "url": "https://github.com/PipeKnight/drig-race-driver",
-      "review": "Required"
-    },
-    {
       "repository": "loopyd/bof3-decompilation",
       "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
       "url": "https://github.com/loopyd/bof3-decompilation",
+      "review": "Required"
+    },
+    {
+      "repository": "OpenGangstar/gangstar-wch-decomp",
+      "description": "Decompilation of Gangstar: West Coast Hustle (Gameloft, 2009)",
+      "url": "https://github.com/OpenGangstar/gangstar-wch-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "PipeKnight/drig-race-driver",
+      "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
+      "url": "https://github.com/PipeKnight/drig-race-driver",
       "review": "Required"
     },
     {
@@ -553,6 +559,12 @@
       "repository": "doyaGu/Ballanced",
       "description": "The reversed code of Ballance.",
       "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
+      "repository": "NoiserMars/TSGOG-PC",
+      "description": "Native PC port of the Old-Gen version of The Simpsons Game, built on its decompilation",
+      "url": "https://github.com/NoiserMars/TSGOG-PC",
       "review": "Required"
     },
     {
@@ -646,15 +658,9 @@
       "review": "Required"
     },
     {
-      "repository": "SWFplayer/Star-Warfare-2",
-      "description": "Decompilation of Star Warfare 2 by Freyr Games, 2014, Android",
-      "url": "https://github.com/SWFplayer/Star-Warfare-2",
-      "review": "Required"
-    },
-    {
-      "repository": "OpenGangstar/gangstar-wch-decomp",
-      "description": "Decompilation of Gangstar: West Coast Hustle (Gameloft, 2009, Android) — native ARM library, 4,661 game functions",
-      "url": "https://github.com/OpenGangstar/gangstar-wch-decomp",
+      "repository": "Otakinho-Radiscal/Nacho-recomp",
+      "description": "Native PC port of Doritos Crash Course (Xbox 360 XBLA) via static recompilation with ReXGlue, with working Xbox 360 avatars. Bring your own game files.",
+      "url": "https://github.com/Otakinho-Radiscal/Nacho-recomp",
       "review": "Required"
     },
     {
@@ -685,12 +691,6 @@
       "repository": "maledict741-source/DoveZ-The-Second-Wave-2004-Recompiled-and-Remastered-",
       "description": "DoveZ: The Second Wave, a sequência do shmup DOVE (1999),  agora rodando no PC, Android e Nintendo Switch",
       "url": "https://github.com/maledict741-source/DoveZ-The-Second-Wave-2004-Recompiled-and-Remastered-",
-      "review": "Required"
-    },
-    {
-      "repository": "Otakinho-Radiscal/Nacho-recomp",
-      "description": "Native PC port of Doritos Crash Course (Xbox 360 XBLA) via static recompilation with ReXGlue, with working Xbox 360 avatars. Bring your own game files.",
-      "url": "https://github.com/Otakinho-Radiscal/Nacho-recomp",
       "review": "Required"
     },
     {
