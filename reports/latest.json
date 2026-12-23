@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T19:11:20.689071+00:00",
+  "checkedAt": "2026-12-23T01:25:29.495411+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
@@ -370,21 +376,15 @@
       "review": "Required"
     },
     {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "repository": "RentedRubbery/DW1Godot",
+      "description": "A re-implementation of Discworld in the Godot Engine for easier use on modern systems, featuring fixes to the original game.",
+      "url": "https://github.com/RentedRubbery/DW1Godot",
       "review": "Required"
     },
     {
       "repository": "undecuple/project-pyrrhus",
       "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
       "url": "https://github.com/undecuple/project-pyrrhus",
-      "review": "Required"
-    },
-    {
-      "repository": "RentedRubbery/DW1Godot",
-      "description": "A re-implementation of Discworld in the Godot Engine for easier use on modern systems, featuring fixes to the original game.",
-      "url": "https://github.com/RentedRubbery/DW1Godot",
       "review": "Required"
     },
     {
@@ -532,21 +532,15 @@
       "review": "Required"
     },
     {
-      "repository": "loopyd/bof3-decompilation",
-      "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
-      "url": "https://github.com/loopyd/bof3-decompilation",
+      "repository": "Nerver-zip/mini-car-racing-decomp",
+      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
+      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
       "review": "Required"
     },
     {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
-      "review": "Required"
-    },
-    {
-      "repository": "Nerver-zip/mini-car-racing-decomp",
-      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
-      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
       "review": "Required"
     },
     {
@@ -559,6 +553,18 @@
       "repository": "doyaGu/Ballanced",
       "description": "The reversed code of Ballance.",
       "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
+      "repository": "loopyd/bof3-decompilation",
+      "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
+      "url": "https://github.com/loopyd/bof3-decompilation",
+      "review": "Required"
+    },
+    {
+      "repository": "mmzret/rmz4",
+      "description": "WIP: Decompilation of Megaman Zero 4 (J)",
+      "url": "https://github.com/mmzret/rmz4",
       "review": "Required"
     },
     {
@@ -649,12 +655,6 @@
       "repository": "XSauroxPlayer/CrazyDrake-Revived",
       "description": "Native C + SDL3 port of Crazy Drake for modern Windows, rebuilt from the retail executable with Ghidra",
       "url": "https://github.com/XSauroxPlayer/CrazyDrake-Revived",
-      "review": "Required"
-    },
-    {
-      "repository": "robbert229/lrr-portable",
-      "description": "A port of Lego Rock Raiders (1999) for modern systems. Currently supports Mac, Linux, and Windows",
-      "url": "https://github.com/robbert229/lrr-portable",
       "review": "Required"
     },
     {
