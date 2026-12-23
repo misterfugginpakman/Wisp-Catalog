@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T01:25:29.495411+00:00",
+  "checkedAt": "2026-12-23T07:28:11.641694+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -352,15 +352,15 @@
       "review": "Required"
     },
     {
-      "repository": "valentderah/totk-pc-recomp",
-      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "url": "https://github.com/valentderah/totk-pc-recomp",
-      "review": "Required"
-    },
-    {
       "repository": "ifBars/goldeneye-rs",
       "description": "Independent native Windows Rust rewrite of GoldenEye 007 for Wii (2010). Bring your own game image. Work in progress.",
       "url": "https://github.com/ifBars/goldeneye-rs",
+      "review": "Required"
+    },
+    {
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
       "review": "Required"
     },
     {
@@ -544,12 +544,6 @@
       "review": "Required"
     },
     {
-      "repository": "Xeeynamo/sotn-decomp",
-      "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
-      "url": "https://github.com/Xeeynamo/sotn-decomp",
-      "review": "Required"
-    },
-    {
       "repository": "doyaGu/Ballanced",
       "description": "The reversed code of Ballance.",
       "url": "https://github.com/doyaGu/Ballanced",
@@ -559,6 +553,12 @@
       "repository": "loopyd/bof3-decompilation",
       "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
       "url": "https://github.com/loopyd/bof3-decompilation",
+      "review": "Required"
+    },
+    {
+      "repository": "Xeeynamo/sotn-decomp",
+      "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
+      "url": "https://github.com/Xeeynamo/sotn-decomp",
       "review": "Required"
     },
     {
