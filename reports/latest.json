@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T19:10:44.597999+00:00",
+  "checkedAt": "2026-12-24T01:23:04.818669+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "undecuple/project-pyrrhus",
       "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
       "url": "https://github.com/undecuple/project-pyrrhus",
@@ -355,12 +361,6 @@
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
       "review": "Required"
     },
     {
@@ -526,6 +526,12 @@
       "review": "Required"
     },
     {
+      "repository": "loopyd/bof3-decompilation",
+      "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
+      "url": "https://github.com/loopyd/bof3-decompilation",
+      "review": "Required"
+    },
+    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
@@ -559,12 +565,6 @@
       "repository": "doyaGu/Ballanced",
       "description": "The reversed code of Ballance.",
       "url": "https://github.com/doyaGu/Ballanced",
-      "review": "Required"
-    },
-    {
-      "repository": "loopyd/bof3-decompilation",
-      "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
-      "url": "https://github.com/loopyd/bof3-decompilation",
       "review": "Required"
     },
     {
@@ -658,6 +658,12 @@
       "review": "Required"
     },
     {
+      "repository": "GC-Guy-Recomp/GC2PC",
+      "description": "Turns your own GameCube games into native Windows programs (static recompilation)",
+      "url": "https://github.com/GC-Guy-Recomp/GC2PC",
+      "review": "Required"
+    },
+    {
       "repository": "giacomozama/live-and-recompiled",
       "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
       "url": "https://github.com/giacomozama/live-and-recompiled",
@@ -667,12 +673,6 @@
       "repository": "Otakinho-Radiscal/Nacho-recomp",
       "description": "Native PC port of Doritos Crash Course (Xbox 360 XBLA) via static recompilation with ReXGlue, with working Xbox 360 avatars. Bring your own game files.",
       "url": "https://github.com/Otakinho-Radiscal/Nacho-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "GC-Guy-Recomp/GC2PC",
-      "description": "Turns your own GameCube games into native Windows programs (static recompilation)",
-      "url": "https://github.com/GC-Guy-Recomp/GC2PC",
       "review": "Required"
     },
     {
