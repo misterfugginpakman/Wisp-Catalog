@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T13:19:02.251936+00:00",
+  "checkedAt": "2026-12-24T19:04:02.440270+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -526,6 +526,12 @@
       "review": "Required"
     },
     {
+      "repository": "Nerver-zip/mini-car-racing-decomp",
+      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
+      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
@@ -535,12 +541,6 @@
       "repository": "Tatsh/expert-xylophone",
       "description": "Expert xylophone.",
       "url": "https://github.com/Tatsh/expert-xylophone",
-      "review": "Required"
-    },
-    {
-      "repository": "Nerver-zip/mini-car-racing-decomp",
-      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
-      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
       "review": "Required"
     },
     {
@@ -589,6 +589,12 @@
       "repository": "mmzret/rmz4",
       "description": "WIP: Decompilation of Megaman Zero 4 (J)",
       "url": "https://github.com/mmzret/rmz4",
+      "review": "Required"
+    },
+    {
+      "repository": "lorenzomp7/DatBoiDatGame",
+      "description": "Unofficial 64-bit Android port of Dat Boi - Dat Game (2016), rebuilt in Java and OpenGL ES 2.0. Original graphics, physics and audio, extra MLG and Backflip modes, no ads.",
+      "url": "https://github.com/lorenzomp7/DatBoiDatGame",
       "review": "Required"
     },
     {
@@ -649,12 +655,6 @@
       "repository": "Subarasheese/pes6decomp",
       "description": "A decompilation of Pro Evolution Soccer 6 PS2 PAL (SLES-542.03)",
       "url": "https://github.com/Subarasheese/pes6decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "XSauroxPlayer/CrazyDrake-Revived",
-      "description": "Native C + SDL3 port of Crazy Drake for modern Windows, rebuilt from the retail executable with Ghidra",
-      "url": "https://github.com/XSauroxPlayer/CrazyDrake-Revived",
       "review": "Required"
     },
     {
