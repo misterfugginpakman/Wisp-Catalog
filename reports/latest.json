@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T07:28:07.165100+00:00",
+  "checkedAt": "2026-12-25T13:10:02.744721+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -358,6 +358,12 @@
       "review": "Required"
     },
     {
+      "repository": "elipp/ctr-rs",
+      "description": "An online-focused Rust reimplementation of the CTR Native project (PS1, 1999), for Windows, Linux, macOS and Android.",
+      "url": "https://github.com/elipp/ctr-rs",
+      "review": "Required"
+    },
+    {
       "repository": "nekomancer01/DarkSoulsPS2",
       "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
       "url": "https://github.com/nekomancer01/DarkSoulsPS2",
@@ -427,12 +433,6 @@
       "repository": "PaulCombal/mw2-recompiled",
       "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
       "url": "https://github.com/PaulCombal/mw2-recompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "elipp/ctr-rs",
-      "description": "An online-focused Rust reimplementation of the CTR Native project (PS1, 1999), for Windows, Linux, macOS and Android.",
-      "url": "https://github.com/elipp/ctr-rs",
       "review": "Required"
     },
     {
@@ -532,15 +532,15 @@
       "review": "Required"
     },
     {
-      "repository": "Nerver-zip/mini-car-racing-decomp",
-      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
-      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
-      "review": "Required"
-    },
-    {
       "repository": "loopyd/bof3-decompilation",
       "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
       "url": "https://github.com/loopyd/bof3-decompilation",
+      "review": "Required"
+    },
+    {
+      "repository": "Nerver-zip/mini-car-racing-decomp",
+      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
+      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
       "review": "Required"
     },
     {
