@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T13:10:02.744721+00:00",
+  "checkedAt": "2026-12-25T19:00:29.240068+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -658,6 +658,12 @@
       "review": "Required"
     },
     {
+      "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
+      "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
+      "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
+      "review": "Required"
+    },
+    {
       "repository": "giacomozama/live-and-recompiled",
       "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
       "url": "https://github.com/giacomozama/live-and-recompiled",
@@ -697,12 +703,6 @@
       "repository": "maledict741-source/DoveZ-The-Second-Wave-2004-Recompiled-and-Remastered-",
       "description": "DoveZ: The Second Wave, a sequência do shmup DOVE (1999),  agora rodando no PC, Android e Nintendo Switch",
       "url": "https://github.com/maledict741-source/DoveZ-The-Second-Wave-2004-Recompiled-and-Remastered-",
-      "review": "Required"
-    },
-    {
-      "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
-      "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
-      "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
       "review": "Required"
     },
     {
