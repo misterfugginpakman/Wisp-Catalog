@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T19:00:29.240068+00:00",
+  "checkedAt": "2026-12-26T01:20:53.537113+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "elipp/ctr-rs",
+      "description": "An online-focused Rust reimplementation of the CTR Native project (PS1, 1999), for Windows, Linux, macOS and Android.",
+      "url": "https://github.com/elipp/ctr-rs",
+      "review": "Required"
+    },
+    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
@@ -355,12 +361,6 @@
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "elipp/ctr-rs",
-      "description": "An online-focused Rust reimplementation of the CTR Native project (PS1, 1999), for Windows, Linux, macOS and Android.",
-      "url": "https://github.com/elipp/ctr-rs",
       "review": "Required"
     },
     {
@@ -526,21 +526,27 @@
       "review": "Required"
     },
     {
-      "repository": "PipeKnight/drig-race-driver",
-      "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
-      "url": "https://github.com/PipeKnight/drig-race-driver",
-      "review": "Required"
-    },
-    {
       "repository": "loopyd/bof3-decompilation",
       "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
       "url": "https://github.com/loopyd/bof3-decompilation",
       "review": "Required"
     },
     {
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
       "repository": "Nerver-zip/mini-car-racing-decomp",
       "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
       "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "PipeKnight/drig-race-driver",
+      "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
+      "url": "https://github.com/PipeKnight/drig-race-driver",
       "review": "Required"
     },
     {
@@ -583,12 +589,6 @@
       "repository": "Tatsh/wavelength",
       "description": "Reconstructed source of the PlayStation 2 game Amplitude.",
       "url": "https://github.com/Tatsh/wavelength",
-      "review": "Required"
-    },
-    {
-      "repository": "doyaGu/Ballanced",
-      "description": "The reversed code of Ballance.",
-      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
@@ -658,6 +658,12 @@
       "review": "Required"
     },
     {
+      "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+      "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
+      "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+      "review": "Required"
+    },
+    {
       "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
       "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
@@ -691,12 +697,6 @@
       "repository": "spacefarergames/Rayman264RecompHD",
       "description": "Rayman 2 HD Recomp 1.0 — automatic Upscayl Lite textures, reactive foliage and enhanced environments. Unofficial PC fork.",
       "url": "https://github.com/spacefarergames/Rayman264RecompHD",
-      "review": "Required"
-    },
-    {
-      "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
-      "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
-      "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
       "review": "Required"
     },
     {
