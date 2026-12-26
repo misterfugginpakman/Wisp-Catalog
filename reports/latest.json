@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T13:04:51.971794+00:00",
+  "checkedAt": "2026-12-26T18:58:56.000383+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,9 +346,9 @@
   ],
   "candidates": [
     {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "repository": "daveleone/eternal-ring-recomp",
+      "description": "Native PC port of FromSoftware’s Eternal Ring (PS2) through static recompilation. Built with Rust, with modding and HD texture support",
+      "url": "https://github.com/daveleone/eternal-ring-recomp",
       "review": "Required"
     },
     {
@@ -358,15 +358,21 @@
       "review": "Required"
     },
     {
-      "repository": "elipp/ctr-rs",
-      "description": "An online-focused Rust reimplementation of the CTR Native project (PS1, 1999), for Windows, Linux, macOS and Android.",
-      "url": "https://github.com/elipp/ctr-rs",
-      "review": "Required"
-    },
-    {
       "repository": "nekomancer01/DarkSoulsPS2",
       "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
       "url": "https://github.com/nekomancer01/DarkSoulsPS2",
+      "review": "Required"
+    },
+    {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "elipp/ctr-rs",
+      "description": "An online-focused Rust reimplementation of the CTR Native project (PS1, 1999), for Windows, Linux, macOS and Android.",
+      "url": "https://github.com/elipp/ctr-rs",
       "review": "Required"
     },
     {
@@ -379,12 +385,6 @@
       "repository": "undecuple/project-pyrrhus",
       "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
       "url": "https://github.com/undecuple/project-pyrrhus",
-      "review": "Required"
-    },
-    {
-      "repository": "daveleone/eternal-ring-recomp",
-      "description": "Native PC port of FromSoftware’s Eternal Ring (PS2) through static recompilation. Built with Rust, with modding and HD texture support",
-      "url": "https://github.com/daveleone/eternal-ring-recomp",
       "review": "Required"
     },
     {
@@ -658,6 +658,12 @@
       "review": "Required"
     },
     {
+      "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
+      "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
+      "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
+      "review": "Required"
+    },
+    {
       "repository": "giacomozama/live-and-recompiled",
       "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
       "url": "https://github.com/giacomozama/live-and-recompiled",
@@ -667,12 +673,6 @@
       "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
       "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
-      "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
-      "url": "https://github.com/IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
       "review": "Required"
     },
     {
