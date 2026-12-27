@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T18:58:56.000383+00:00",
+  "checkedAt": "2026-12-27T01:21:03.799087+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,12 +346,6 @@
   ],
   "candidates": [
     {
-      "repository": "daveleone/eternal-ring-recomp",
-      "description": "Native PC port of FromSoftware’s Eternal Ring (PS2) through static recompilation. Built with Rust, with modding and HD texture support",
-      "url": "https://github.com/daveleone/eternal-ring-recomp",
-      "review": "Required"
-    },
-    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
@@ -361,6 +355,12 @@
       "repository": "nekomancer01/DarkSoulsPS2",
       "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
       "url": "https://github.com/nekomancer01/DarkSoulsPS2",
+      "review": "Required"
+    },
+    {
+      "repository": "daveleone/eternal-ring-recomp",
+      "description": "Native PC port of FromSoftware’s Eternal Ring (PS2) through static recompilation. Built with Rust, with modding and HD texture support",
+      "url": "https://github.com/daveleone/eternal-ring-recomp",
       "review": "Required"
     },
     {
@@ -532,6 +532,18 @@
       "review": "Required"
     },
     {
+      "repository": "Nerver-zip/mini-car-racing-decomp",
+      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
+      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/expert-rotary-phone",
+      "description": "Expert Rotary Phone.",
+      "url": "https://github.com/Tatsh/expert-rotary-phone",
+      "review": "Required"
+    },
+    {
       "repository": "loopyd/bof3-decompilation",
       "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
       "url": "https://github.com/loopyd/bof3-decompilation",
@@ -553,12 +565,6 @@
       "repository": "doyaGu/Ballanced",
       "description": "The reversed code of Ballance.",
       "url": "https://github.com/doyaGu/Ballanced",
-      "review": "Required"
-    },
-    {
-      "repository": "Nerver-zip/mini-car-racing-decomp",
-      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
-      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
       "review": "Required"
     },
     {
@@ -613,12 +619,6 @@
       "repository": "themuffinator/ThreewaveQ3A-reverse",
       "description": "Reverse engineering & source reconstruction of ThreewaveQ3A v1.7 for Quake III Arena (CTF, CaptureStrike, Classic CTF, Portal, Arena & UIE) — 100% byte-for-byte parity",
       "url": "https://github.com/themuffinator/ThreewaveQ3A-reverse",
-      "review": "Required"
-    },
-    {
-      "repository": "Tatsh/expert-rotary-phone",
-      "description": "Expert Rotary Phone.",
-      "url": "https://github.com/Tatsh/expert-rotary-phone",
       "review": "Required"
     },
     {
