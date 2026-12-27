@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T01:21:03.799087+00:00",
+  "checkedAt": "2026-12-27T13:28:42.311222+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,12 @@
   ],
   "candidates": [
     {
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "valentderah/totk-pc-recomp",
       "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
       "url": "https://github.com/valentderah/totk-pc-recomp",
@@ -361,12 +367,6 @@
       "repository": "daveleone/eternal-ring-recomp",
       "description": "Native PC port of FromSoftware’s Eternal Ring (PS2) through static recompilation. Built with Rust, with modding and HD texture support",
       "url": "https://github.com/daveleone/eternal-ring-recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
       "review": "Required"
     },
     {
@@ -532,6 +532,12 @@
       "review": "Required"
     },
     {
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
+      "review": "Required"
+    },
+    {
       "repository": "Nerver-zip/mini-car-racing-decomp",
       "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
       "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
@@ -559,12 +565,6 @@
       "repository": "OpenGangstar/gangstar-wch-decomp",
       "description": "Decompilation of Gangstar: West Coast Hustle (Gameloft, 2009)",
       "url": "https://github.com/OpenGangstar/gangstar-wch-decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "doyaGu/Ballanced",
-      "description": "The reversed code of Ballance.",
-      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
@@ -664,15 +664,15 @@
       "review": "Required"
     },
     {
-      "repository": "giacomozama/live-and-recompiled",
-      "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
-      "url": "https://github.com/giacomozama/live-and-recompiled",
-      "review": "Required"
-    },
-    {
       "repository": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
       "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
       "url": "https://github.com/IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+      "review": "Required"
+    },
+    {
+      "repository": "giacomozama/live-and-recompiled",
+      "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
+      "url": "https://github.com/giacomozama/live-and-recompiled",
       "review": "Required"
     },
     {
