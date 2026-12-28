@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27T22:23:36.765154+00:00",
+  "checkedAt": "2026-12-28T06:49:27.863555+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -346,6 +346,18 @@
   ],
   "candidates": [
     {
+      "repository": "47PADO47/nfs-mw",
+      "description": "🦀 Rust rewrite of Need for Speed: Most Wanted (2005) PC v1.3 / Black Edition with bevy engine",
+      "url": "https://github.com/47PADO47/nfs-mw",
+      "review": "Required"
+    },
+    {
+      "repository": "Berny23/slingshot-animals-recomp",
+      "description": "Unofficial static recompilation of Rovio's old Android Angry Birds games (+ mods) for Linux, Windows, macOS, 64-bit Android and Nintendo Switch (homebrew). Games: Classic, Seasons, Rio, Space, Star Wars, Star Wars 2, Stella.",
+      "url": "https://github.com/Berny23/slingshot-animals-recomp",
+      "review": "Required"
+    },
+    {
       "repository": "marinohardin/SFC2-decomp",
       "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
       "url": "https://github.com/marinohardin/SFC2-decomp",
@@ -355,12 +367,6 @@
       "repository": "nekomancer01/DarkSoulsPS2",
       "description": "Homebrew PS2 port of Dark Souls Remastered: C/VU1 engine plus exporters that read your own copy of the game (no game data included)",
       "url": "https://github.com/nekomancer01/DarkSoulsPS2",
-      "review": "Required"
-    },
-    {
-      "repository": "Berny23/slingshot-animals-recomp",
-      "description": "Unofficial static recompilation of Rovio's old Android Angry Birds games (+ mods) for Linux, Windows, macOS, 64-bit Android and Nintendo Switch (homebrew). Games: Classic, Seasons, Rio, Space, Star Wars, Star Wars 2, Stella.",
-      "url": "https://github.com/Berny23/slingshot-animals-recomp",
       "review": "Required"
     },
     {
@@ -481,12 +487,6 @@
       "repository": "PBera18/B2recomp",
       "description": "Recompile Bayonetta 2 statically for native Windows play from your own Switch dump, with reimplemented input, audio, and NVN-on-Vulkan graphics.",
       "url": "https://github.com/PBera18/B2recomp",
-      "review": "Required"
-    },
-    {
-      "repository": "47PADO47/nfs-mw",
-      "description": "🦀 Rust rewrite of Need for Speed: Most Wanted (2005) PC v1.3 / Black Edition with bevy engine",
-      "url": "https://github.com/47PADO47/nfs-mw",
       "review": "Required"
     },
     {
@@ -655,6 +655,12 @@
       "repository": "Subarasheese/pes6decomp",
       "description": "A decompilation of Pro Evolution Soccer 6 PS2 PAL (SLES-542.03)",
       "url": "https://github.com/Subarasheese/pes6decomp",
+      "review": "Required"
+    },
+    {
+      "repository": "broecker/fu1995",
+      "description": "Flight Unlimited 1995",
+      "url": "https://github.com/broecker/fu1995",
       "review": "Required"
     },
     {
