@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T06:37:26.012387+00:00",
+  "checkedAt": "2026-12-31T19:56:05.992702+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -343,9 +343,15 @@
   ],
   "candidates": [
     {
-      "repository": "AquaDanCookie/paradise-chateau-recomp",
-      "description": "Paradise Chateau as a native Rust program for Linux and Windows, recompiled from the Godot web build",
-      "url": "https://github.com/AquaDanCookie/paradise-chateau-recomp",
+      "repository": "OpenPhantom/OpenPhantom",
+      "description": "Star Wars Episode I: The Phantom Menace (1999) PC modernized with online co-op multiplayer for up to 4 players. Play on Windows 10/11, Steam Deck and Proton with a modern installer, widescreen and ultrawide support, uncapped FPS, FOV fixes, improved controls, restored music and video, engine reimplementation and modding tools.",
+      "url": "https://github.com/OpenPhantom/OpenPhantom",
+      "review": "Required"
+    },
+    {
+      "repository": "GeReV/dragonisles-decomp",
+      "description": "A source reconstruction of Dragon Isles (Hebrew: איי הדרקון), a 1993 MS-DOS game by Udi and Yuval Aharoni",
+      "url": "https://github.com/GeReV/dragonisles-decomp",
       "review": "Required"
     },
     {
@@ -355,15 +361,15 @@
       "review": "Required"
     },
     {
-      "repository": "marinohardin/SFC2-decomp",
-      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
-      "url": "https://github.com/marinohardin/SFC2-decomp",
-      "review": "Required"
-    },
-    {
       "repository": "ifBars/goldeneye-rs",
       "description": "Independent native Windows Rust rewrite of GoldenEye 007 for Wii (2010). Bring your own game image. Work in progress.",
       "url": "https://github.com/ifBars/goldeneye-rs",
+      "review": "Required"
+    },
+    {
+      "repository": "valentderah/totk-pc-recomp",
+      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
+      "url": "https://github.com/valentderah/totk-pc-recomp",
       "review": "Required"
     },
     {
@@ -373,15 +379,15 @@
       "review": "Required"
     },
     {
-      "repository": "OpenPhantom/OpenPhantom",
-      "description": "Star Wars Episode I: The Phantom Menace (1999) PC modernized with online co-op multiplayer for up to 4 players. Play on Windows 10/11, Steam Deck and Proton with a modern installer, widescreen and ultrawide support, uncapped FPS, FOV fixes, improved controls, restored music and video, engine reimplementation and modding tools.",
-      "url": "https://github.com/OpenPhantom/OpenPhantom",
+      "repository": "marinohardin/SFC2-decomp",
+      "description": "A matching decompilation of Star Trek: Starfleet Command II, verified byte for byte against the original. Both Orion Pirates and Empires at War.",
+      "url": "https://github.com/marinohardin/SFC2-decomp",
       "review": "Required"
     },
     {
-      "repository": "valentderah/totk-pc-recomp",
-      "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-      "url": "https://github.com/valentderah/totk-pc-recomp",
+      "repository": "AquaDanCookie/paradise-chateau-recomp",
+      "description": "Paradise Chateau as a native Rust program for Linux and Windows, recompiled from the Godot web build",
+      "url": "https://github.com/AquaDanCookie/paradise-chateau-recomp",
       "review": "Required"
     },
     {
@@ -517,15 +523,33 @@
       "review": "Required"
     },
     {
-      "repository": "saulob/tmnt-turtles-in-time-reshelled-recompiled",
-      "description": "TMNT: Turtles in Time Re-Shelled native PC port via static recompilation, with 4K rendering, 4-player online co-op, Português Brasil, TRG launcher, and experimental Linux/Steam Deck support",
-      "url": "https://github.com/saulob/tmnt-turtles-in-time-reshelled-recompiled",
-      "review": "Required"
-    },
-    {
       "repository": "PipeKnight/drig-race-driver",
       "description": "DRIG: an open-source reimplementation of Race Driver: GRID (2008) for modern systems",
       "url": "https://github.com/PipeKnight/drig-race-driver",
+      "review": "Required"
+    },
+    {
+      "repository": "driftywinds/rashroad",
+      "description": "Static decomp of Road Rash to be playable almost anywhere (no game files included)",
+      "url": "https://github.com/driftywinds/rashroad",
+      "review": "Required"
+    },
+    {
+      "repository": "Tatsh/expert-xylophone",
+      "description": "Expert xylophone.",
+      "url": "https://github.com/Tatsh/expert-xylophone",
+      "review": "Required"
+    },
+    {
+      "repository": "loopyd/bof3-decompilation",
+      "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
+      "url": "https://github.com/loopyd/bof3-decompilation",
+      "review": "Required"
+    },
+    {
+      "repository": "doyaGu/Ballanced",
+      "description": "The reversed code of Ballance.",
+      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
@@ -538,18 +562,6 @@
       "repository": "Subarasheese/pes6decomp",
       "description": "A decompilation of Pro Evolution Soccer 6 PS2 PAL (SLES-542.03)",
       "url": "https://github.com/Subarasheese/pes6decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "driftywinds/rashroad",
-      "description": "Static decomp of Road Rash to be playable almost anywhere (no game files included)",
-      "url": "https://github.com/driftywinds/rashroad",
-      "review": "Required"
-    },
-    {
-      "repository": "loopyd/bof3-decompilation",
-      "description": "Reconstruction of the US version of Breath of Fire III (SLUS-00422) for the Sony Playstation® from binary",
-      "url": "https://github.com/loopyd/bof3-decompilation",
       "review": "Required"
     },
     {
@@ -580,12 +592,6 @@
       "repository": "ObsoleteMadness/afinalunity-decomp",
       "description": "A decompilation of the MS-DOS version of Star Trek: The Next Generation - A Final Unity. Includes modern SDL port.",
       "url": "https://github.com/ObsoleteMadness/afinalunity-decomp",
-      "review": "Required"
-    },
-    {
-      "repository": "doyaGu/Ballanced",
-      "description": "The reversed code of Ballance.",
-      "url": "https://github.com/doyaGu/Ballanced",
       "review": "Required"
     },
     {
@@ -631,12 +637,6 @@
       "review": "Required"
     },
     {
-      "repository": "Tatsh/expert-xylophone",
-      "description": "Expert xylophone.",
-      "url": "https://github.com/Tatsh/expert-xylophone",
-      "review": "Required"
-    },
-    {
       "repository": "Xeeynamo/sotn-decomp",
       "description": "Decompilation of Castlevania: Symphony of the Night (PSX, PSP, Saturn)",
       "url": "https://github.com/Xeeynamo/sotn-decomp",
@@ -655,9 +655,15 @@
       "review": "Required"
     },
     {
-      "repository": "itasimo/Pursuit-Force-Decomp",
-      "description": "Decompilation of  Pursuit Force",
-      "url": "https://github.com/itasimo/Pursuit-Force-Decomp",
+      "repository": "Buguinha0202/SuperstarsRecomp",
+      "description": "Mario Party Superstars Recompiled (PC Port) — Native Windows, Linux, Steam Deck & macOS static recompilation with Vulkan 4K/120 FPS, Online Multiplayer & RecompLauncher support.",
+      "url": "https://github.com/Buguinha0202/SuperstarsRecomp",
+      "review": "Required"
+    },
+    {
+      "repository": "cookingwithsimon/Skate1Recompiled",
+      "description": "",
+      "url": "https://github.com/cookingwithsimon/Skate1Recompiled",
       "review": "Required"
     },
     {
@@ -724,12 +730,6 @@
       "repository": "mdonaberger/hwh-decompiled",
       "description": "A machine-assisted, preservation-focused decompilation and static recompilation effort for 'Hollywood High' (1996), by Theatrix Interactive. It runs natively on Windows, MacOS ARM64, and Linux (AppImage), and includes a clean-room re-implementation of a famous early TTS engine.",
       "url": "https://github.com/mdonaberger/hwh-decompiled",
-      "review": "Required"
-    },
-    {
-      "repository": "cookingwithsimon/Skate1Recompiled",
-      "description": "",
-      "url": "https://github.com/cookingwithsimon/Skate1Recompiled",
       "review": "Required"
     },
     {
