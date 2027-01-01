@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T07:04:56.623033+00:00",
+  "checkedAt": "2027-01-01T19:56:59.874772+00:00",
   "projects": [
     {
       "id": "zelda64-recomp",
@@ -343,6 +343,12 @@
   ],
   "candidates": [
     {
+      "repository": "PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "url": "https://github.com/PaulCombal/mw2-recompiled",
+      "review": "Required"
+    },
+    {
       "repository": "AquaDanCookie/paradise-chateau-recomp",
       "description": "Paradise Chateau as a native Rust program for Linux and Windows, recompiled from the Godot web build",
       "url": "https://github.com/AquaDanCookie/paradise-chateau-recomp",
@@ -394,12 +400,6 @@
       "repository": "undecuple/project-pyrrhus",
       "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
       "url": "https://github.com/undecuple/project-pyrrhus",
-      "review": "Required"
-    },
-    {
-      "repository": "PaulCombal/mw2-recompiled",
-      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
-      "url": "https://github.com/PaulCombal/mw2-recompiled",
       "review": "Required"
     },
     {
@@ -547,6 +547,12 @@
       "review": "Required"
     },
     {
+      "repository": "Nerver-zip/mini-car-racing-decomp",
+      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
+      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
+      "review": "Required"
+    },
+    {
       "repository": "Tatsh/expert-xylophone",
       "description": "Expert xylophone.",
       "url": "https://github.com/Tatsh/expert-xylophone",
@@ -601,12 +607,6 @@
       "review": "Required"
     },
     {
-      "repository": "Nerver-zip/mini-car-racing-decomp",
-      "description": "Asphalt Duell (2001), rebuilt in C++20 for Windows and Linux. Bring your own disc.",
-      "url": "https://github.com/Nerver-zip/mini-car-racing-decomp",
-      "review": "Required"
-    },
-    {
       "repository": "qad3n/b1.7.3-decomp-client",
       "description": "Decompiled Minecraft Beta 1.7.3 client source and mappings",
       "url": "https://github.com/qad3n/b1.7.3-decomp-client",
@@ -631,9 +631,9 @@
       "review": "Required"
     },
     {
-      "repository": "OpenGangstar/gangstar-wch-decomp",
+      "repository": "OpenGangstar/gwch-decomp",
       "description": "Decompilation of Gangstar: West Coast Hustle (Gameloft, 2009)",
-      "url": "https://github.com/OpenGangstar/gangstar-wch-decomp",
+      "url": "https://github.com/OpenGangstar/gwch-decomp",
       "review": "Required"
     },
     {
@@ -662,7 +662,7 @@
     },
     {
       "repository": "Buguinha0202/SuperstarsRecomp",
-      "description": "Mario Party Superstars Recompiled (PC Port) — Native Windows, Linux, Steam Deck & macOS static recompilation with Vulkan 4K/120 FPS, Online Multiplayer & RecompLauncher support.",
+      "description": "Mario Party Superstars Recomp / Recompiled (PC Port) — Native Windows, Linux, Steam Deck & macOS static recompilation with Vulkan 4K/120 FPS, Online Multiplayer & RecompLauncher support.",
       "url": "https://github.com/Buguinha0202/SuperstarsRecomp",
       "review": "Required"
     },
